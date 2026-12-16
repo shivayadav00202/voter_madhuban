@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "start": "node server/index.js",
     "server": "node server/index.js",
     "seed": "node server/seed.js",
     "import-once": "node server/watchImports.js --once",
