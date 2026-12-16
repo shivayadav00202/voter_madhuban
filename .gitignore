@@ -1,0 +1,9 @@
+node_modules
+dist
+.env
+*.log
+__pycache__/
+imports/*.pdf
+imports/processed/
+imports/failed/
+

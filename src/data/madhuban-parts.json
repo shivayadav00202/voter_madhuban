@@ -1,0 +1,6159 @@
+{
+  "metadata": {
+    "sourceUrl": "https://voterlist.co.in/madhuban/",
+    "officialEciUrl": "https://voters.eci.gov.in/download-eroll",
+    "assemblyNo": 353,
+    "assemblyName": "Madhuban",
+    "assemblyNameLocal": "मधुबन",
+    "category": "GEN",
+    "stateName": "Uttar Pradesh",
+    "stateCode": "S24",
+    "districtName": "Mau",
+    "districtNameLocal": "मऊ",
+    "districtCode": "S2448",
+    "parliamentName": "घोसी",
+    "parliamentNameEn": "Ghosi",
+    "parliamentCategory": "सामान्य",
+    "totalPartsExpected": 454,
+    "electoralRolls": [
+      {
+        "year": 2026,
+        "rolls": [
+          "Supplement-3 2026",
+          "Supplement-2 2026",
+          "SIR FinalRoll - 2026",
+          "SIR DraftRoll - 2026"
+        ]
+      },
+      {
+        "year": 2025,
+        "rolls": [
+          "Supplement-4 2025",
+          "Bye Election Final Roll 2025",
+          "Draft Roll - 2025",
+          "Bye Election Draft Roll 2025",
+          "Final Roll 2025"
+        ]
+      },
+      {
+        "year": 2024,
+        "rolls": [
+          "General Election 2024"
+        ]
+      }
+    ],
+    "representatives": {
+      "mla": {
+        "role": "Current MLA (Assembly Constituency 353)",
+        "name": "Ram Bilash Chauhan",
+        "party": "Bharatiya Janata Party",
+        "criminalStatus": "No"
+      },
+      "mp": {
+        "role": "Current MP (Ghosi Parliamentary Constituency)",
+        "name": "Rajeev Rai",
+        "party": "Samajwadi Party",
+        "criminalStatus": "Yes"
+      }
+    }
+  },
+  "partCount": 454,
+  "parts": [
+    {
+      "partNumber": 1,
+      "partName": "Primary School Karampur",
+      "rawPartName": "PRIMARY SCHOOL KARAMPUR",
+      "baseLocation": "Primary School Karampur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school karampur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 2,
+      "partName": "Primary School Sarbaspur",
+      "rawPartName": "PRIMARY SCHOOL SARBASPUR",
+      "baseLocation": "Primary School Sarbaspur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school sarbaspur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 3,
+      "partName": "Primary School Takteuvarampur",
+      "rawPartName": "PRIMARY SCHOOL TAKTEUVARAMPUR",
+      "baseLocation": "Primary School Takteuvarampur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school takteuvarampur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 4,
+      "partName": "Junior High School Katihari Bujurg Room No. 1",
+      "rawPartName": "JUNIOR HIGH SCHOOL KATIHARI BUJURG ROOM NO. 1",
+      "baseLocation": "Junior High School Katihari Bujurg",
+      "room": "1",
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "junior high school katihari bujurg",
+      "siblingParts": [
+        4,
+        5,
+        6
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 5,
+      "partName": "Junior High School Katihari Bujurg Room No. 2",
+      "rawPartName": "JUNIOR HIGH SCHOOL KATIHARI BUJURG ROOM NO. 2",
+      "baseLocation": "Junior High School Katihari Bujurg",
+      "room": "2",
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "junior high school katihari bujurg",
+      "siblingParts": [
+        4,
+        5,
+        6
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 6,
+      "partName": "Junior High School Katihari Bujurg Room No. 3",
+      "rawPartName": "JUNIOR HIGH SCHOOL KATIHARI BUJURG ROOM NO. 3",
+      "baseLocation": "Junior High School Katihari Bujurg",
+      "room": "3",
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "junior high school katihari bujurg",
+      "siblingParts": [
+        4,
+        5,
+        6
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 7,
+      "partName": "Primary School Paliyamahmoodpur",
+      "rawPartName": "PRIMARY SCHOOL PALIYAMAHMOODPUR",
+      "baseLocation": "Primary School Paliyamahmoodpur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school paliyamahmoodpur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 8,
+      "partName": "Primary School Kudhani Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL KUDHANI ROOM NO. 1",
+      "baseLocation": "Primary School Kudhani",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school kudhani",
+      "siblingParts": [
+        8,
+        9
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 9,
+      "partName": "Primary School Kudhani Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL KUDHANI ROOM NO. 2",
+      "baseLocation": "Primary School Kudhani",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school kudhani",
+      "siblingParts": [
+        8,
+        9
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 10,
+      "partName": "Primary School Ijrar",
+      "rawPartName": "PRIMARY SCHOOL IJRAR",
+      "baseLocation": "Primary School Ijrar",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school ijrar",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 11,
+      "partName": "Primary School Ramgarh",
+      "rawPartName": "PRIMARY SCHOOL RAMGARH",
+      "baseLocation": "Primary School Ramgarh",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school ramgarh",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 12,
+      "partName": "Primary School Khantiya",
+      "rawPartName": "PRIMARY SCHOOL KHANTIYA",
+      "baseLocation": "Primary School Khantiya",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school khantiya",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 13,
+      "partName": "Upper Primary School Khantiya",
+      "rawPartName": "UPPER PRIMARY SCHOOL KHANTIYA",
+      "baseLocation": "Upper Primary School Khantiya",
+      "room": null,
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "upper primary school khantiya",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 14,
+      "partName": "Primary School Madhopur",
+      "rawPartName": "PRIMARY SCHOOL MADHOPUR",
+      "baseLocation": "Primary School Madhopur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school madhopur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 15,
+      "partName": "Panchayat Bhawan Patkhauli",
+      "rawPartName": "PANCHAYAT BHAWAN PATKHAULI",
+      "baseLocation": "Panchayat Bhawan Patkhauli",
+      "room": null,
+      "facilityType": "Panchayat / Anganwadi",
+      "locationGroupKey": "panchayat bhawan patkhauli",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 16,
+      "partName": "Primary School Saraikhwajabade",
+      "rawPartName": "PRIMARY SCHOOL SARAIKHWAJABADE",
+      "baseLocation": "Primary School Saraikhwajabade",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school saraikhwajabade",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 17,
+      "partName": "Primary School Madidullah Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL MADIDULLAH ROOM NO. 1",
+      "baseLocation": "Primary School Madidullah",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school madidullah",
+      "siblingParts": [
+        17,
+        18
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 18,
+      "partName": "Primary School Madidullah Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL MADIDULLAH ROOM NO. 2",
+      "baseLocation": "Primary School Madidullah",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school madidullah",
+      "siblingParts": [
+        17,
+        18
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 19,
+      "partName": "Sant Vinoba Inter College Muhammadabad Sipah Room No. 1",
+      "rawPartName": "SANT VINOBA INTER COLLEGE MUHAMMADABAD SIPAH ROOM NO. 1",
+      "baseLocation": "Sant Vinoba Inter College Muhammadabad Sipah",
+      "room": "1",
+      "facilityType": "College / High School",
+      "locationGroupKey": "sant vinoba inter college muhammadabad sipah",
+      "siblingParts": [
+        19,
+        20,
+        21
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 20,
+      "partName": "Sant Vinoba Inter College Muhammadabad Sipah Room No. 2",
+      "rawPartName": "SANT VINOBA INTER COLLEGE MUHAMMADABAD SIPAH ROOM NO. 2",
+      "baseLocation": "Sant Vinoba Inter College Muhammadabad Sipah",
+      "room": "2",
+      "facilityType": "College / High School",
+      "locationGroupKey": "sant vinoba inter college muhammadabad sipah",
+      "siblingParts": [
+        19,
+        20,
+        21
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 21,
+      "partName": "Sant Vinoba Inter College Muhammadabad Sipah Room No. 3",
+      "rawPartName": "SANT VINOBA INTER COLLEGE MUHAMMADABAD SIPAH ROOM NO. 3",
+      "baseLocation": "Sant Vinoba Inter College Muhammadabad Sipah",
+      "room": "3",
+      "facilityType": "College / High School",
+      "locationGroupKey": "sant vinoba inter college muhammadabad sipah",
+      "siblingParts": [
+        19,
+        20,
+        21
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 22,
+      "partName": "Primary School Atarasava Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL ATARASAVA ROOM NO. 1",
+      "baseLocation": "Primary School Atarasava",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school atarasava",
+      "siblingParts": [
+        22,
+        23
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 23,
+      "partName": "Primary School Atarasava Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL ATARASAVA ROOM NO. 2",
+      "baseLocation": "Primary School Atarasava",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school atarasava",
+      "siblingParts": [
+        22,
+        23
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 24,
+      "partName": "Composite School Reyanv Room No. 1",
+      "rawPartName": "COMPOSITE SCHOOL REYANV ROOM NO. 1",
+      "baseLocation": "Composite School Reyanv",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school reyanv",
+      "siblingParts": [
+        24,
+        25,
+        26
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 25,
+      "partName": "Composite School Reyanv Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL REYANV ROOM NO. 2",
+      "baseLocation": "Composite School Reyanv",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school reyanv",
+      "siblingParts": [
+        24,
+        25,
+        26
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 26,
+      "partName": "Composite School Reyanv Room No. 3",
+      "rawPartName": "COMPOSITE SCHOOL REYANV ROOM NO. 3",
+      "baseLocation": "Composite School Reyanv",
+      "room": "3",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school reyanv",
+      "siblingParts": [
+        24,
+        25,
+        26
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 27,
+      "partName": "Primary School Badraon Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL BADRAON ROOM NO. 1",
+      "baseLocation": "Primary School Badraon",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school badraon",
+      "siblingParts": [
+        27,
+        28
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 28,
+      "partName": "Primary School Badraon Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL BADRAON ROOM NO. 2",
+      "baseLocation": "Primary School Badraon",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school badraon",
+      "siblingParts": [
+        27,
+        28
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 29,
+      "partName": "Junior High School Khonhachawar",
+      "rawPartName": "JUNIOR HIGH SCHOOL KHONHACHAWAR",
+      "baseLocation": "Junior High School Khonhachawar",
+      "room": null,
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "junior high school khonhachawar",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 30,
+      "partName": "Primary School Khijirpur",
+      "rawPartName": "PRIMARY SCHOOL KHIJIRPUR",
+      "baseLocation": "Primary School Khijirpur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school khijirpur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 31,
+      "partName": "Panchayat Bhawan Karanpur",
+      "rawPartName": "PANCHAYAT BHAWAN KARANPUR",
+      "baseLocation": "Panchayat Bhawan Karanpur",
+      "room": null,
+      "facilityType": "Panchayat / Anganwadi",
+      "locationGroupKey": "panchayat bhawan karanpur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 32,
+      "partName": "Junior High School Jamuwari",
+      "rawPartName": "JUNIOR HIGH SCHOOL JAMUWARI",
+      "baseLocation": "Junior High School Jamuwari",
+      "room": null,
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "junior high school jamuwari",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 33,
+      "partName": "Anganwadi Kendra Jamuwari",
+      "rawPartName": "ANGANWADI KENDRA JAMUWARI",
+      "baseLocation": "Anganwadi Kendra Jamuwari",
+      "room": null,
+      "facilityType": "Panchayat / Anganwadi",
+      "locationGroupKey": "anganwadi kendra jamuwari",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 34,
+      "partName": "Composite School Bhatmila Room No. 1",
+      "rawPartName": "COMPOSITE SCHOOL BHATMILA ROOM NO. 1",
+      "baseLocation": "Composite School Bhatmila",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school bhatmila",
+      "siblingParts": [
+        34,
+        35
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 35,
+      "partName": "Composite School Bhatmila Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL BHATMILA ROOM NO. 2",
+      "baseLocation": "Composite School Bhatmila",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school bhatmila",
+      "siblingParts": [
+        34,
+        35
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 36,
+      "partName": "Composite School Muzar Bujurg Room No. 1",
+      "rawPartName": "COMPOSITE SCHOOL MUZAR BUJURG ROOM NO. 1",
+      "baseLocation": "Composite School Muzar Bujurg",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school muzar bujurg",
+      "siblingParts": [
+        36,
+        37
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 37,
+      "partName": "Composite School Muzar Bujurg Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL MUZAR BUJURG ROOM NO. 2",
+      "baseLocation": "Composite School Muzar Bujurg",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school muzar bujurg",
+      "siblingParts": [
+        36,
+        37
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 38,
+      "partName": "Primary School Pandepar",
+      "rawPartName": "PRIMARY SCHOOL PANDEPAR",
+      "baseLocation": "Primary School Pandepar",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school pandepar",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 39,
+      "partName": "Primary School Usari Khurd Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL USARI KHURD ROOM NO. 1",
+      "baseLocation": "Primary School Usari Khurd",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school usari khurd",
+      "siblingParts": [
+        39,
+        40,
+        41
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 40,
+      "partName": "Primary School Usari Khurd Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL USARI KHURD ROOM NO. 2",
+      "baseLocation": "Primary School Usari Khurd",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school usari khurd",
+      "siblingParts": [
+        39,
+        40,
+        41
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 41,
+      "partName": "Primary School Usari Khurd Room No. 3",
+      "rawPartName": "PRIMARY SCHOOL USARI KHURD ROOM NO. 3",
+      "baseLocation": "Primary School Usari Khurd",
+      "room": "3",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school usari khurd",
+      "siblingParts": [
+        39,
+        40,
+        41
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 42,
+      "partName": "Composite School Usari Bujurg Room No. 1",
+      "rawPartName": "COMPOSITE SCHOOL USARI BUJURG ROOM NO. 1",
+      "baseLocation": "Composite School Usari Bujurg",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school usari bujurg",
+      "siblingParts": [
+        42,
+        43
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 43,
+      "partName": "Composite School Usari Bujurg Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL USARI BUJURG ROOM NO. 2",
+      "baseLocation": "Composite School Usari Bujurg",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school usari bujurg",
+      "siblingParts": [
+        42,
+        43
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 44,
+      "partName": "Shantanand Swantantra Bharat Inter College Amila Room No. 1",
+      "rawPartName": "SHANTANAND SWANTANTRA BHARAT INTER COLLEGE AMILA ROOM NO. 1",
+      "baseLocation": "Shantanand Swantantra Bharat Inter College Amila",
+      "room": "1",
+      "facilityType": "College / High School",
+      "locationGroupKey": "shantanand swantantra bharat inter college amila",
+      "siblingParts": [
+        44,
+        45
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 45,
+      "partName": "Shantanand Swantantra Bharat Inter College Amila Room No. 2",
+      "rawPartName": "SHANTANAND SWANTANTRA BHARAT INTER COLLEGE AMILA ROOM NO. 2",
+      "baseLocation": "Shantanand Swantantra Bharat Inter College Amila",
+      "room": "2",
+      "facilityType": "College / High School",
+      "locationGroupKey": "shantanand swantantra bharat inter college amila",
+      "siblingParts": [
+        44,
+        45
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 46,
+      "partName": "Composit School Khanigah Room No. 1",
+      "rawPartName": "COMPOSIT SCHOOL KHANIGAH ROOM NO. 1",
+      "baseLocation": "Composit School Khanigah",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composit school khanigah",
+      "siblingParts": [
+        46,
+        47,
+        48
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 47,
+      "partName": "Composit School Khanigah Room No. 2",
+      "rawPartName": "COMPOSIT SCHOOL KHANIGAH ROOM NO. 2",
+      "baseLocation": "Composit School Khanigah",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composit school khanigah",
+      "siblingParts": [
+        46,
+        47,
+        48
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 48,
+      "partName": "Composit School Khanigah Room No. 3",
+      "rawPartName": "COMPOSIT SCHOOL KHANIGAH ROOM NO. 3",
+      "baseLocation": "Composit School Khanigah",
+      "room": "3",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composit school khanigah",
+      "siblingParts": [
+        46,
+        47,
+        48
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 49,
+      "partName": "Primary School Chirayadand Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL CHIRAYADAND ROOM NO. 1",
+      "baseLocation": "Primary School Chirayadand",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school chirayadand",
+      "siblingParts": [
+        49,
+        50
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 50,
+      "partName": "Primary School Chirayadand Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL CHIRAYADAND ROOM NO. 2",
+      "baseLocation": "Primary School Chirayadand",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school chirayadand",
+      "siblingParts": [
+        49,
+        50
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 51,
+      "partName": "Primary School Saryan",
+      "rawPartName": "PRIMARY SCHOOL SARYAN",
+      "baseLocation": "Primary School Saryan",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school saryan",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 52,
+      "partName": "Primary School Karpiya Malik",
+      "rawPartName": "PRIMARY SCHOOL KARPIYA MALIK",
+      "baseLocation": "Primary School Karpiya Malik",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school karpiya malik",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 53,
+      "partName": "Primary School Hadhuaa",
+      "rawPartName": "PRIMARY SCHOOL HADHUAA",
+      "baseLocation": "Primary School Hadhuaa",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school hadhuaa",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 54,
+      "partName": "Primary School Baharampur",
+      "rawPartName": "PRIMARY SCHOOL BAHARAMPUR",
+      "baseLocation": "Primary School Baharampur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school baharampur",
+      "siblingParts": [
+        54,
+        229,
+        230
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 55,
+      "partName": "Primary School Nonari",
+      "rawPartName": "PRIMARY SCHOOL NONARI",
+      "baseLocation": "Primary School Nonari",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school nonari",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 56,
+      "partName": "Composite School Sonadih Room No. 1",
+      "rawPartName": "COMPOSITE SCHOOL SONADIH ROOM NO. 1",
+      "baseLocation": "Composite School Sonadih",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school sonadih",
+      "siblingParts": [
+        56,
+        57
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 57,
+      "partName": "Composite School Sonadih Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL SONADIH ROOM NO. 2",
+      "baseLocation": "Composite School Sonadih",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school sonadih",
+      "siblingParts": [
+        56,
+        57
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 58,
+      "partName": "Composite School Gofa Room No. 1",
+      "rawPartName": "COMPOSITE SCHOOL GOFA ROOM NO. 1",
+      "baseLocation": "Composite School Gofa",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school gofa",
+      "siblingParts": [
+        58,
+        59
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 59,
+      "partName": "Composite School Gofa Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL GOFA ROOM NO. 2",
+      "baseLocation": "Composite School Gofa",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school gofa",
+      "siblingParts": [
+        58,
+        59
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 60,
+      "partName": "Composite School Khairamuhammadpur",
+      "rawPartName": "COMPOSITE SCHOOL KHAIRAMUHAMMADPUR",
+      "baseLocation": "Composite School Khairamuhammadpur",
+      "room": null,
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school khairamuhammadpur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 61,
+      "partName": "Primary School Pidsui Ahilaspur Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL PIDSUI AHILASPUR ROOM NO. 1",
+      "baseLocation": "Primary School Pidsui Ahilaspur",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school pidsui ahilaspur",
+      "siblingParts": [
+        61,
+        62
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 62,
+      "partName": "Primary School Pidsui Ahilaspur Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL PIDSUI AHILASPUR ROOM NO. 2",
+      "baseLocation": "Primary School Pidsui Ahilaspur",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school pidsui ahilaspur",
+      "siblingParts": [
+        61,
+        62
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 63,
+      "partName": "Primary School Tesupar Room No.1",
+      "rawPartName": "PRIMARY SCHOOL TESUPAR ROOM NO.1",
+      "baseLocation": "Primary School Tesupar",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school tesupar",
+      "siblingParts": [
+        63,
+        64
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 64,
+      "partName": "Primary School Tesupar Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL TESUPAR ROOM NO. 2",
+      "baseLocation": "Primary School Tesupar",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school tesupar",
+      "siblingParts": [
+        63,
+        64
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 65,
+      "partName": "Primary School Banafa Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL BANAFA ROOM NO. 1",
+      "baseLocation": "Primary School Banafa",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school banafa",
+      "siblingParts": [
+        65,
+        66
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 66,
+      "partName": "Primary School Banafa Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL BANAFA ROOM NO. 2",
+      "baseLocation": "Primary School Banafa",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school banafa",
+      "siblingParts": [
+        65,
+        66
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 67,
+      "partName": "Junior High School Mu0 Hasanpur Room No. 1",
+      "rawPartName": "JUNIOR HIGH SCHOOL MU0 HASANPUR ROOM NO. 1",
+      "baseLocation": "Junior High School Mu0 Hasanpur",
+      "room": "1",
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "junior high school mu0 hasanpur",
+      "siblingParts": [
+        67,
+        68
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 68,
+      "partName": "Junior High School Mu0 Hasanpur Room No. 2",
+      "rawPartName": "JUNIOR HIGH SCHOOL MU0 HASANPUR ROOM NO. 2",
+      "baseLocation": "Junior High School Mu0 Hasanpur",
+      "room": "2",
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "junior high school mu0 hasanpur",
+      "siblingParts": [
+        67,
+        68
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 69,
+      "partName": "Composite School Biraichha",
+      "rawPartName": "COMPOSITE SCHOOL BIRAICHHA",
+      "baseLocation": "Composite School Biraichha",
+      "room": null,
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school biraichha",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 70,
+      "partName": "Primary School Mahawalpur",
+      "rawPartName": "PRIMARY SCHOOL MAHAWALPUR",
+      "baseLocation": "Primary School Mahawalpur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school mahawalpur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 71,
+      "partName": "Primary School Revali Narharpur",
+      "rawPartName": "PRIMARY SCHOOL REVALI NARHARPUR",
+      "baseLocation": "Primary School Revali Narharpur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school revali narharpur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 72,
+      "partName": "Primary School Sarangua Mehdupar Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL SARANGUA MEHDUPAR ROOM NO. 1",
+      "baseLocation": "Primary School Sarangua Mehdupar",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school sarangua mehdupar",
+      "siblingParts": [
+        72,
+        73
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 73,
+      "partName": "Primary School Sarangua Mehdupar Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL SARANGUA MEHDUPAR ROOM NO. 2",
+      "baseLocation": "Primary School Sarangua Mehdupar",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school sarangua mehdupar",
+      "siblingParts": [
+        72,
+        73
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 74,
+      "partName": "Primary School Basaratpur Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL BASARATPUR ROOM NO. 1",
+      "baseLocation": "Primary School Basaratpur",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school basaratpur",
+      "siblingParts": [
+        74,
+        75
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 75,
+      "partName": "Primary School Basaratpur Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL BASARATPUR ROOM NO. 2",
+      "baseLocation": "Primary School Basaratpur",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school basaratpur",
+      "siblingParts": [
+        74,
+        75
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 76,
+      "partName": "Primary School Chummanar",
+      "rawPartName": "PRIMARY SCHOOL CHUMMANAR",
+      "baseLocation": "Primary School Chummanar",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school chummanar",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 77,
+      "partName": "Primary School Barkola",
+      "rawPartName": "PRIMARY SCHOOL BARKOLA",
+      "baseLocation": "Primary School Barkola",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school barkola",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 78,
+      "partName": "Primary School Hemei Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL HEMEI ROOM NO. 1",
+      "baseLocation": "Primary School Hemei",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school hemei",
+      "siblingParts": [
+        78,
+        79
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 79,
+      "partName": "Primary School Hemei Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL HEMEI ROOM NO. 2",
+      "baseLocation": "Primary School Hemei",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school hemei",
+      "siblingParts": [
+        78,
+        79
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 80,
+      "partName": "Composite School Hemai Pipari",
+      "rawPartName": "COMPOSITE SCHOOL HEMAI PIPARI",
+      "baseLocation": "Composite School Hemai Pipari",
+      "room": null,
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school hemai pipari",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 81,
+      "partName": "Composite School Kusumha",
+      "rawPartName": "COMPOSITE SCHOOL KUSUMHA",
+      "baseLocation": "Composite School Kusumha",
+      "room": null,
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school kusumha",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 82,
+      "partName": "Composite School Muradpur",
+      "rawPartName": "COMPOSITE SCHOOL MURADPUR",
+      "baseLocation": "Composite School Muradpur",
+      "room": null,
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school muradpur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 83,
+      "partName": "Primary School Shahpur",
+      "rawPartName": "PRIMARY SCHOOL SHAHPUR",
+      "baseLocation": "Primary School Shahpur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school shahpur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 84,
+      "partName": "Primary School Muhammadpur Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL MUHAMMADPUR ROOM NO. 1",
+      "baseLocation": "Primary School Muhammadpur",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school muhammadpur",
+      "siblingParts": [
+        84,
+        85
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 85,
+      "partName": "Primary School Muhammadpur Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL MUHAMMADPUR ROOM NO. 2",
+      "baseLocation": "Primary School Muhammadpur",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school muhammadpur",
+      "siblingParts": [
+        84,
+        85
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 86,
+      "partName": "Composite School Jhontpur",
+      "rawPartName": "COMPOSITE SCHOOL JHONTPUR",
+      "baseLocation": "Composite School Jhontpur",
+      "room": null,
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school jhontpur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 87,
+      "partName": "Primary School Panil Vihta",
+      "rawPartName": "PRIMARY SCHOOL PANIL VIHTA",
+      "baseLocation": "Primary School Panil Vihta",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school panil vihta",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 88,
+      "partName": "Composite School Siarhi Barjala Room No. 1",
+      "rawPartName": "COMPOSITE SCHOOL SIARHI BARJALA ROOM NO. 1",
+      "baseLocation": "Composite School Siarhi Barjala",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school siarhi barjala",
+      "siblingParts": [
+        88,
+        89,
+        90
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 89,
+      "partName": "Composite School Siarhi Barjala Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL SIARHI BARJALA ROOM NO. 2",
+      "baseLocation": "Composite School Siarhi Barjala",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school siarhi barjala",
+      "siblingParts": [
+        88,
+        89,
+        90
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 90,
+      "partName": "Composite School Siarhi Barjala Room No. 3",
+      "rawPartName": "COMPOSITE SCHOOL SIARHI BARJALA ROOM NO. 3",
+      "baseLocation": "Composite School Siarhi Barjala",
+      "room": "3",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school siarhi barjala",
+      "siblingParts": [
+        88,
+        89,
+        90
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 91,
+      "partName": "Primary School Manikpur",
+      "rawPartName": "PRIMARY SCHOOL MANIKPUR",
+      "baseLocation": "Primary School Manikpur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school manikpur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 92,
+      "partName": "Primary School Pharsara Khurd",
+      "rawPartName": "PRIMARY SCHOOL PHARSARA KHURD",
+      "baseLocation": "Primary School Pharsara Khurd",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school pharsara khurd",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 93,
+      "partName": "Composite School Pharsara Bujurg",
+      "rawPartName": "COMPOSITE SCHOOL PHARSARA BUJURG",
+      "baseLocation": "Composite School Pharsara Bujurg",
+      "room": null,
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school pharsara bujurg",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 94,
+      "partName": "Primary School Lami",
+      "rawPartName": "PRIMARY SCHOOL LAMI",
+      "baseLocation": "Primary School Lami",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school lami",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 95,
+      "partName": "Primary School Taranpur",
+      "rawPartName": "PRIMARY SCHOOL TARANPUR",
+      "baseLocation": "Primary School Taranpur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school taranpur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 96,
+      "partName": "Primary School Hardhauli Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL HARDHAULI ROOM NO. 1",
+      "baseLocation": "Primary School Hardhauli",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school hardhauli",
+      "siblingParts": [
+        96,
+        97
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 97,
+      "partName": "Primary School Hardhauli Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL HARDHAULI ROOM NO. 2",
+      "baseLocation": "Primary School Hardhauli",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school hardhauli",
+      "siblingParts": [
+        96,
+        97
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 98,
+      "partName": "Primary School Chak Bhagwandas Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL CHAK BHAGWANDAS ROOM NO. 1",
+      "baseLocation": "Primary School Chak Bhagwandas",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school chak bhagwandas",
+      "siblingParts": [
+        98,
+        99
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 99,
+      "partName": "Primary School Chak Bhagwandas Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL CHAK BHAGWANDAS ROOM NO. 2",
+      "baseLocation": "Primary School Chak Bhagwandas",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school chak bhagwandas",
+      "siblingParts": [
+        98,
+        99
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 100,
+      "partName": "Shri Durga Ji Intermediate College Chiutidand",
+      "rawPartName": "SHRI DURGA JI INTERMEDIATE COLLEGE CHIUTIDAND",
+      "baseLocation": "Shri Durga Ji Intermediate College Chiutidand",
+      "room": null,
+      "facilityType": "College / High School",
+      "locationGroupKey": "shri durga ji intermediate college chiutidand",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 101,
+      "partName": "Primary School Kadipur",
+      "rawPartName": "PRIMARY SCHOOL KADIPUR",
+      "baseLocation": "Primary School Kadipur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school kadipur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 102,
+      "partName": "Primary School Bhainsakhrag Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL BHAINSAKHRAG ROOM NO. 1",
+      "baseLocation": "Primary School Bhainsakhrag",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school bhainsakhrag",
+      "siblingParts": [
+        102,
+        103,
+        104
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 103,
+      "partName": "Primary School Bhainsakhrag Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL BHAINSAKHRAG ROOM NO. 2",
+      "baseLocation": "Primary School Bhainsakhrag",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school bhainsakhrag",
+      "siblingParts": [
+        102,
+        103,
+        104
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 104,
+      "partName": "Primary School Bhainsakhrag Room No. 3",
+      "rawPartName": "PRIMARY SCHOOL BHAINSAKHRAG ROOM NO. 3",
+      "baseLocation": "Primary School Bhainsakhrag",
+      "room": "3",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school bhainsakhrag",
+      "siblingParts": [
+        102,
+        103,
+        104
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 105,
+      "partName": "Primary School Kharkauli",
+      "rawPartName": "PRIMARY SCHOOL KHARKAULI",
+      "baseLocation": "Primary School Kharkauli",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school kharkauli",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 106,
+      "partName": "Panchayat Bhawan Ibrahimabad",
+      "rawPartName": "PANCHAYAT BHAWAN IBRAHIMABAD",
+      "baseLocation": "Panchayat Bhawan Ibrahimabad",
+      "room": null,
+      "facilityType": "Panchayat / Anganwadi",
+      "locationGroupKey": "panchayat bhawan ibrahimabad",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 107,
+      "partName": "Victory Inter College Dohrighat Room No. 1",
+      "rawPartName": "VICTORY INTER COLLEGE DOHRIGHAT ROOM NO. 1",
+      "baseLocation": "Victory Inter College Dohrighat",
+      "room": "1",
+      "facilityType": "College / High School",
+      "locationGroupKey": "victory inter college dohrighat",
+      "siblingParts": [
+        107,
+        108,
+        109
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 108,
+      "partName": "Victory Inter College Dohrighat Room No. 2",
+      "rawPartName": "VICTORY INTER COLLEGE DOHRIGHAT ROOM NO. 2",
+      "baseLocation": "Victory Inter College Dohrighat",
+      "room": "2",
+      "facilityType": "College / High School",
+      "locationGroupKey": "victory inter college dohrighat",
+      "siblingParts": [
+        107,
+        108,
+        109
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 109,
+      "partName": "Victory Inter College Dohrighat Room No. 3",
+      "rawPartName": "VICTORY INTER COLLEGE DOHRIGHAT ROOM NO. 3",
+      "baseLocation": "Victory Inter College Dohrighat",
+      "room": "3",
+      "facilityType": "College / High School",
+      "locationGroupKey": "victory inter college dohrighat",
+      "siblingParts": [
+        107,
+        108,
+        109
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 110,
+      "partName": "Composite School Dohrighat Naya Bhavan Room No. 1",
+      "rawPartName": "COMPOSITE SCHOOL DOHRIGHAT NAYA BHAVAN ROOM NO. 1",
+      "baseLocation": "Composite School Dohrighat Naya Bhavan",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school dohrighat naya bhavan",
+      "siblingParts": [
+        110,
+        111
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 111,
+      "partName": "Composite School Dohrighat Naya Bhavan Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL DOHRIGHAT NAYA BHAVAN ROOM NO. 2",
+      "baseLocation": "Composite School Dohrighat Naya Bhavan",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school dohrighat naya bhavan",
+      "siblingParts": [
+        110,
+        111
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 112,
+      "partName": "Parvati Devi Balika Inter College Dohrighat Room No. 1",
+      "rawPartName": "PARVATI DEVI BALIKA INTER COLLEGE DOHRIGHAT ROOM NO. 1",
+      "baseLocation": "Parvati Devi Balika Inter College Dohrighat",
+      "room": "1",
+      "facilityType": "College / High School",
+      "locationGroupKey": "parvati devi balika inter college dohrighat",
+      "siblingParts": [
+        112,
+        113,
+        114
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 113,
+      "partName": "Parvati Devi Balika Inter College Dohrighat Room No. 2",
+      "rawPartName": "PARVATI DEVI BALIKA INTER COLLEGE DOHRIGHAT ROOM NO. 2",
+      "baseLocation": "Parvati Devi Balika Inter College Dohrighat",
+      "room": "2",
+      "facilityType": "College / High School",
+      "locationGroupKey": "parvati devi balika inter college dohrighat",
+      "siblingParts": [
+        112,
+        113,
+        114
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 114,
+      "partName": "Parvati Devi Balika Inter College Dohrighat Room No. 3",
+      "rawPartName": "PARVATI DEVI BALIKA INTER COLLEGE DOHRIGHAT ROOM NO. 3",
+      "baseLocation": "Parvati Devi Balika Inter College Dohrighat",
+      "room": "3",
+      "facilityType": "College / High School",
+      "locationGroupKey": "parvati devi balika inter college dohrighat",
+      "siblingParts": [
+        112,
+        113,
+        114
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 115,
+      "partName": "Primary School Dohrighat No. 2 Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL DOHRIGHAT NO. 2 ROOM NO. 1",
+      "baseLocation": "Primary School Dohrighat No. 2",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school dohrighat no. 2",
+      "siblingParts": [
+        115,
+        116,
+        117
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 116,
+      "partName": "Primary School Dohrighat No. 2 Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL DOHRIGHAT NO. 2 ROOM NO. 2",
+      "baseLocation": "Primary School Dohrighat No. 2",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school dohrighat no. 2",
+      "siblingParts": [
+        115,
+        116,
+        117
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 117,
+      "partName": "Primary School Dohrighat No. 2 Room No. 3",
+      "rawPartName": "PRIMARY SCHOOL DOHRIGHAT NO. 2 ROOM NO. 3",
+      "baseLocation": "Primary School Dohrighat No. 2",
+      "room": "3",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school dohrighat no. 2",
+      "siblingParts": [
+        115,
+        116,
+        117
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 118,
+      "partName": "Primary School Bahadurpur Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL BAHADURPUR ROOM NO. 1",
+      "baseLocation": "Primary School Bahadurpur",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school bahadurpur",
+      "siblingParts": [
+        118,
+        119,
+        419,
+        420
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 119,
+      "partName": "Primary School Bahadurpur Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL BAHADURPUR ROOM NO. 2",
+      "baseLocation": "Primary School Bahadurpur",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school bahadurpur",
+      "siblingParts": [
+        118,
+        119,
+        419,
+        420
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 120,
+      "partName": "Primary School Budhawar Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL BUDHAWAR ROOM NO. 1",
+      "baseLocation": "Primary School Budhawar",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school budhawar",
+      "siblingParts": [
+        120,
+        121
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 121,
+      "partName": "Primary School Budhawar Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL BUDHAWAR ROOM NO. 2",
+      "baseLocation": "Primary School Budhawar",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school budhawar",
+      "siblingParts": [
+        120,
+        121
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 122,
+      "partName": "Composite School Patnai Bujurg Room No. 1",
+      "rawPartName": "COMPOSITE SCHOOL PATNAI BUJURG ROOM NO. 1",
+      "baseLocation": "Composite School Patnai Bujurg",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school patnai bujurg",
+      "siblingParts": [
+        122,
+        123
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 123,
+      "partName": "Composite School Patnai Bujurg Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL PATNAI BUJURG ROOM NO. 2",
+      "baseLocation": "Composite School Patnai Bujurg",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school patnai bujurg",
+      "siblingParts": [
+        122,
+        123
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 124,
+      "partName": "Primary School Saraya",
+      "rawPartName": "PRIMARY SCHOOL SARAYA",
+      "baseLocation": "Primary School Saraya",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school saraya",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 125,
+      "partName": "Primary School Thakurgaon Room No.1",
+      "rawPartName": "PRIMARY SCHOOL THAKURGAON ROOM NO.1",
+      "baseLocation": "Primary School Thakurgaon",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school thakurgaon",
+      "siblingParts": [
+        125,
+        126
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 126,
+      "partName": "Primary School Thakurgaon Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL THAKURGAON ROOM NO. 2",
+      "baseLocation": "Primary School Thakurgaon",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school thakurgaon",
+      "siblingParts": [
+        125,
+        126
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 127,
+      "partName": "Composite School Jamira Chauradih",
+      "rawPartName": "COMPOSITE SCHOOL JAMIRA CHAURADIH",
+      "baseLocation": "Composite School Jamira Chauradih",
+      "room": null,
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school jamira chauradih",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 128,
+      "partName": "Primary School Basiyaram Khas",
+      "rawPartName": "PRIMARY SCHOOL BASIYARAM KHAS",
+      "baseLocation": "Primary School Basiyaram Khas",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school basiyaram khas",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 129,
+      "partName": "Primary School Sadason",
+      "rawPartName": "PRIMARY SCHOOL SADASON",
+      "baseLocation": "Primary School Sadason",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school sadason",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 130,
+      "partName": "Composite School Bibipur Room No. 1",
+      "rawPartName": "COMPOSITE SCHOOL BIBIPUR ROOM NO. 1",
+      "baseLocation": "Composite School Bibipur",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school bibipur",
+      "siblingParts": [
+        130,
+        131
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 131,
+      "partName": "Composite School Bibipur Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL BIBIPUR ROOM NO. 2",
+      "baseLocation": "Composite School Bibipur",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school bibipur",
+      "siblingParts": [
+        130,
+        131
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 132,
+      "partName": "Composite School Pous Room No. 1",
+      "rawPartName": "COMPOSITE SCHOOL POUS ROOM NO. 1",
+      "baseLocation": "Composite School Pous",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school pous",
+      "siblingParts": [
+        132,
+        133
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 133,
+      "partName": "Composite School Pous Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL POUS ROOM NO. 2",
+      "baseLocation": "Composite School Pous",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school pous",
+      "siblingParts": [
+        132,
+        133
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 134,
+      "partName": "Primary School Gotha Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL GOTHA ROOM NO. 1",
+      "baseLocation": "Primary School Gotha",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school gotha",
+      "siblingParts": [
+        134,
+        135,
+        136
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 135,
+      "partName": "Primary School Gotha Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL GOTHA ROOM NO. 2",
+      "baseLocation": "Primary School Gotha",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school gotha",
+      "siblingParts": [
+        134,
+        135,
+        136
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 136,
+      "partName": "Primary School Gotha Room No. 3",
+      "rawPartName": "PRIMARY SCHOOL GOTHA ROOM NO. 3",
+      "baseLocation": "Primary School Gotha",
+      "room": "3",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school gotha",
+      "siblingParts": [
+        134,
+        135,
+        136
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 137,
+      "partName": "Junior High School Gotha Naya Bhawan Room No. 1",
+      "rawPartName": "JUNIOR HIGH SCHOOL GOTHA NAYA BHAWAN ROOM NO. 1",
+      "baseLocation": "Junior High School Gotha Naya Bhawan",
+      "room": "1",
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "junior high school gotha naya bhawan",
+      "siblingParts": [
+        137,
+        138,
+        139,
+        140,
+        141
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 138,
+      "partName": "Junior High School Gotha Naya Bhawan Room No. 2",
+      "rawPartName": "JUNIOR HIGH SCHOOL GOTHA NAYA BHAWAN ROOM NO. 2",
+      "baseLocation": "Junior High School Gotha Naya Bhawan",
+      "room": "2",
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "junior high school gotha naya bhawan",
+      "siblingParts": [
+        137,
+        138,
+        139,
+        140,
+        141
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 139,
+      "partName": "Junior High School Gotha Naya Bhawan Room No. 3",
+      "rawPartName": "JUNIOR HIGH SCHOOL GOTHA NAYA BHAWAN ROOM NO. 3",
+      "baseLocation": "Junior High School Gotha Naya Bhawan",
+      "room": "3",
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "junior high school gotha naya bhawan",
+      "siblingParts": [
+        137,
+        138,
+        139,
+        140,
+        141
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 140,
+      "partName": "Junior High School Gotha Naya Bhawan Room No. 4",
+      "rawPartName": "JUNIOR HIGH SCHOOL GOTHA NAYA BHAWAN ROOM NO. 4",
+      "baseLocation": "Junior High School Gotha Naya Bhawan",
+      "room": "4",
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "junior high school gotha naya bhawan",
+      "siblingParts": [
+        137,
+        138,
+        139,
+        140,
+        141
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 141,
+      "partName": "Junior High School Gotha Naya Bhawan Room No. 5",
+      "rawPartName": "JUNIOR HIGH SCHOOL GOTHA NAYA BHAWAN ROOM NO. 5",
+      "baseLocation": "Junior High School Gotha Naya Bhawan",
+      "room": "5",
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "junior high school gotha naya bhawan",
+      "siblingParts": [
+        137,
+        138,
+        139,
+        140,
+        141
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 142,
+      "partName": "Adarsh Purv Madhyamik Balika School Apdariya Haripara Room No. 1",
+      "rawPartName": "ADARSH PURV MADHYAMIK BALIKA SCHOOL APDARIYA HARIPARA ROOM NO. 1",
+      "baseLocation": "Adarsh Purv Madhyamik Balika School Apdariya Haripara",
+      "room": "1",
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "adarsh purv madhyamik balika school apdariya haripara",
+      "siblingParts": [
+        142,
+        143,
+        144
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 143,
+      "partName": "Adarsh Purv Madhyamik Balika School Apdariya Haripara Room No. 2",
+      "rawPartName": "ADARSH PURV MADHYAMIK BALIKA SCHOOL APDARIYA HARIPARA ROOM NO. 2",
+      "baseLocation": "Adarsh Purv Madhyamik Balika School Apdariya Haripara",
+      "room": "2",
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "adarsh purv madhyamik balika school apdariya haripara",
+      "siblingParts": [
+        142,
+        143,
+        144
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 144,
+      "partName": "Adarsh Purv Madhyamik Balika School Apdariya Haripara Room No 3",
+      "rawPartName": "ADARSH PURV MADHYAMIK BALIKA SCHOOL APDARIYA HARIPARA ROOM NO 3",
+      "baseLocation": "Adarsh Purv Madhyamik Balika School Apdariya Haripara",
+      "room": "3",
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "adarsh purv madhyamik balika school apdariya haripara",
+      "siblingParts": [
+        142,
+        143,
+        144
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 145,
+      "partName": "Shri Vindhyachalrai Inter College Korauli Room No. 1",
+      "rawPartName": "SHRI VINDHYACHALRAI INTER COLLEGE KORAULI ROOM NO. 1",
+      "baseLocation": "Shri Vindhyachalrai Inter College Korauli",
+      "room": "1",
+      "facilityType": "College / High School",
+      "locationGroupKey": "shri vindhyachalrai inter college korauli",
+      "siblingParts": [
+        145,
+        146
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 146,
+      "partName": "Shri Vindhyachalrai Inter College Korauli Room No. 2",
+      "rawPartName": "SHRI VINDHYACHALRAI INTER COLLEGE KORAULI ROOM NO. 2",
+      "baseLocation": "Shri Vindhyachalrai Inter College Korauli",
+      "room": "2",
+      "facilityType": "College / High School",
+      "locationGroupKey": "shri vindhyachalrai inter college korauli",
+      "siblingParts": [
+        145,
+        146
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 147,
+      "partName": "Composite School Nagaripar Room No. 1",
+      "rawPartName": "COMPOSITE SCHOOL NAGARIPAR ROOM NO. 1",
+      "baseLocation": "Composite School Nagaripar",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school nagaripar",
+      "siblingParts": [
+        147,
+        148
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 148,
+      "partName": "Composite School Nagaripar Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL NAGARIPAR ROOM NO. 2",
+      "baseLocation": "Composite School Nagaripar",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school nagaripar",
+      "siblingParts": [
+        147,
+        148
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 149,
+      "partName": "Chandramauli Shiksha Dham Inter College Kuranga Room No. 1",
+      "rawPartName": "CHANDRAMAULI SHIKSHA DHAM INTER COLLEGE KURANGA ROOM NO. 1",
+      "baseLocation": "Chandramauli Shiksha Dham Inter College Kuranga",
+      "room": "1",
+      "facilityType": "College / High School",
+      "locationGroupKey": "chandramauli shiksha dham inter college kuranga",
+      "siblingParts": [
+        149,
+        150,
+        151
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 150,
+      "partName": "Chandramauli Shiksha Dham Inter College Kuranga Room No. 2",
+      "rawPartName": "CHANDRAMAULI SHIKSHA DHAM INTER COLLEGE KURANGA ROOM NO. 2",
+      "baseLocation": "Chandramauli Shiksha Dham Inter College Kuranga",
+      "room": "2",
+      "facilityType": "College / High School",
+      "locationGroupKey": "chandramauli shiksha dham inter college kuranga",
+      "siblingParts": [
+        149,
+        150,
+        151
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 151,
+      "partName": "Chandramauli Shiksha Dham Inter College Kuranga Room No. 3",
+      "rawPartName": "CHANDRAMAULI SHIKSHA DHAM INTER COLLEGE KURANGA ROOM NO. 3",
+      "baseLocation": "Chandramauli Shiksha Dham Inter College Kuranga",
+      "room": "3",
+      "facilityType": "College / High School",
+      "locationGroupKey": "chandramauli shiksha dham inter college kuranga",
+      "siblingParts": [
+        149,
+        150,
+        151
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 152,
+      "partName": "Primary School Purmoti",
+      "rawPartName": "PRIMARY SCHOOL PURMOTI",
+      "baseLocation": "Primary School Purmoti",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school purmoti",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 153,
+      "partName": "Junior High School Belauli Sonbarsa Room No. 1",
+      "rawPartName": "JUNIOR HIGH SCHOOL BELAULI SONBARSA ROOM NO. 1",
+      "baseLocation": "Junior High School Belauli Sonbarsa",
+      "room": "1",
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "junior high school belauli sonbarsa",
+      "siblingParts": [
+        153,
+        154,
+        155
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 154,
+      "partName": "Junior High School Belauli Sonbarsa Room No. 2",
+      "rawPartName": "JUNIOR HIGH SCHOOL BELAULI SONBARSA ROOM NO. 2",
+      "baseLocation": "Junior High School Belauli Sonbarsa",
+      "room": "2",
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "junior high school belauli sonbarsa",
+      "siblingParts": [
+        153,
+        154,
+        155
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 155,
+      "partName": "Junior High School Belauli Sonbarsa Room No. 3",
+      "rawPartName": "JUNIOR HIGH SCHOOL BELAULI SONBARSA ROOM NO. 3",
+      "baseLocation": "Junior High School Belauli Sonbarsa",
+      "room": "3",
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "junior high school belauli sonbarsa",
+      "siblingParts": [
+        153,
+        154,
+        155
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 156,
+      "partName": "Primary School Gauridih",
+      "rawPartName": "PRIMARY SCHOOL GAURIDIH",
+      "baseLocation": "Primary School Gauridih",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school gauridih",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 157,
+      "partName": "Primary School Shakkarpurbara Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL SHAKKARPURBARA ROOM NO. 1",
+      "baseLocation": "Primary School Shakkarpurbara",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school shakkarpurbara",
+      "siblingParts": [
+        157,
+        158,
+        159
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 158,
+      "partName": "Primary School Shakkarpurbara Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL SHAKKARPURBARA ROOM NO. 2",
+      "baseLocation": "Primary School Shakkarpurbara",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school shakkarpurbara",
+      "siblingParts": [
+        157,
+        158,
+        159
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 159,
+      "partName": "Primary School Shakkarpurbara Room No. 3",
+      "rawPartName": "PRIMARY SCHOOL SHAKKARPURBARA ROOM NO. 3",
+      "baseLocation": "Primary School Shakkarpurbara",
+      "room": "3",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school shakkarpurbara",
+      "siblingParts": [
+        157,
+        158,
+        159
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 160,
+      "partName": "Primary School Belaksaila Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL BELAKSAILA ROOM NO. 1",
+      "baseLocation": "Primary School Belaksaila",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school belaksaila",
+      "siblingParts": [
+        160,
+        161,
+        162
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 161,
+      "partName": "Primary School Belaksaila Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL BELAKSAILA ROOM NO. 2",
+      "baseLocation": "Primary School Belaksaila",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school belaksaila",
+      "siblingParts": [
+        160,
+        161,
+        162
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 162,
+      "partName": "Primary School Belaksaila Room No. 3",
+      "rawPartName": "PRIMARY SCHOOL BELAKSAILA ROOM NO. 3",
+      "baseLocation": "Primary School Belaksaila",
+      "room": "3",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school belaksaila",
+      "siblingParts": [
+        160,
+        161,
+        162
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 163,
+      "partName": "Shri Shankar Ji Inter College Patjiva Room No. 1",
+      "rawPartName": "SHRI SHANKAR JI INTER COLLEGE PATJIVA ROOM NO. 1",
+      "baseLocation": "Shri Shankar Ji Inter College Patjiva",
+      "room": "1",
+      "facilityType": "College / High School",
+      "locationGroupKey": "shri shankar ji inter college patjiva",
+      "siblingParts": [
+        163,
+        164
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 164,
+      "partName": "Shri Shankar Ji Inter College Patjiva Room No. 2",
+      "rawPartName": "SHRI SHANKAR JI INTER COLLEGE PATJIVA ROOM NO. 2",
+      "baseLocation": "Shri Shankar Ji Inter College Patjiva",
+      "room": "2",
+      "facilityType": "College / High School",
+      "locationGroupKey": "shri shankar ji inter college patjiva",
+      "siblingParts": [
+        163,
+        164
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 165,
+      "partName": "Composite School Karaudi Narayanpur Room No. 1",
+      "rawPartName": "COMPOSITE SCHOOL KARAUDI NARAYANPUR ROOM NO. 1",
+      "baseLocation": "Composite School Karaudi Narayanpur",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school karaudi narayanpur",
+      "siblingParts": [
+        165,
+        166
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 166,
+      "partName": "Composite School Karaudi Narayanpur Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL KARAUDI NARAYANPUR ROOM NO. 2",
+      "baseLocation": "Composite School Karaudi Narayanpur",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school karaudi narayanpur",
+      "siblingParts": [
+        165,
+        166
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 167,
+      "partName": "Primary School Jeevapar",
+      "rawPartName": "PRIMARY SCHOOL JEEVAPAR",
+      "baseLocation": "Primary School Jeevapar",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school jeevapar",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 168,
+      "partName": "Composite School Mishrauli",
+      "rawPartName": "COMPOSITE SCHOOL MISHRAULI",
+      "baseLocation": "Composite School Mishrauli",
+      "room": null,
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school mishrauli",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 169,
+      "partName": "Primary School Chakesar",
+      "rawPartName": "PRIMARY SCHOOL CHAKESAR",
+      "baseLocation": "Primary School Chakesar",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school chakesar",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 170,
+      "partName": "Primary School Chakhasan Chakayat",
+      "rawPartName": "PRIMARY SCHOOL CHAKHASAN CHAKAYAT",
+      "baseLocation": "Primary School Chakhasan Chakayat",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school chakhasan chakayat",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 171,
+      "partName": "Primary School Bandhanpur",
+      "rawPartName": "PRIMARY SCHOOL BANDHANPUR",
+      "baseLocation": "Primary School Bandhanpur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school bandhanpur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 172,
+      "partName": "Primary School Parikhapur",
+      "rawPartName": "PRIMARY SCHOOL PARIKHAPUR",
+      "baseLocation": "Primary School Parikhapur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school parikhapur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 173,
+      "partName": "Composite School Rasoolpur Room No. 1",
+      "rawPartName": "COMPOSITE SCHOOL RASOOLPUR ROOM NO. 1",
+      "baseLocation": "Composite School Rasoolpur",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school rasoolpur",
+      "siblingParts": [
+        173,
+        174
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 174,
+      "partName": "Composite School Rasoolpur Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL RASOOLPUR ROOM NO. 2",
+      "baseLocation": "Composite School Rasoolpur",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school rasoolpur",
+      "siblingParts": [
+        173,
+        174
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 175,
+      "partName": "Primary School Rasoolpur Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL RASOOLPUR ROOM NO. 1",
+      "baseLocation": "Primary School Rasoolpur",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school rasoolpur",
+      "siblingParts": [
+        175,
+        176
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 176,
+      "partName": "Primary School Rasoolpur Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL RASOOLPUR ROOM NO. 2",
+      "baseLocation": "Primary School Rasoolpur",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school rasoolpur",
+      "siblingParts": [
+        175,
+        176
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 177,
+      "partName": "Composite School Jamunipur Room No. 1",
+      "rawPartName": "COMPOSITE SCHOOL JAMUNIPUR ROOM NO. 1",
+      "baseLocation": "Composite School Jamunipur",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school jamunipur",
+      "siblingParts": [
+        177,
+        178
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 178,
+      "partName": "Composite School Jamunipur Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL JAMUNIPUR ROOM NO. 2",
+      "baseLocation": "Composite School Jamunipur",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school jamunipur",
+      "siblingParts": [
+        177,
+        178
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 179,
+      "partName": "Primary School Chakauth Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL CHAKAUTH ROOM NO. 1",
+      "baseLocation": "Primary School Chakauth",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school chakauth",
+      "siblingParts": [
+        179,
+        180,
+        181
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 180,
+      "partName": "Primary School Chakauth Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL CHAKAUTH ROOM NO. 2",
+      "baseLocation": "Primary School Chakauth",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school chakauth",
+      "siblingParts": [
+        179,
+        180,
+        181
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 181,
+      "partName": "Primary School Chakauth Room No. 3",
+      "rawPartName": "PRIMARY SCHOOL CHAKAUTH ROOM NO. 3",
+      "baseLocation": "Primary School Chakauth",
+      "room": "3",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school chakauth",
+      "siblingParts": [
+        179,
+        180,
+        181
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 182,
+      "partName": "Primary School Ibrahimabad Room No -1",
+      "rawPartName": "PRIMARY SCHOOL IBRAHIMABAD ROOM NO -1",
+      "baseLocation": "Primary School Ibrahimabad",
+      "room": "-1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school ibrahimabad",
+      "siblingParts": [
+        182,
+        183
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 183,
+      "partName": "Primary School Ibrahimabad Room No-2",
+      "rawPartName": "PRIMARY SCHOOL IBRAHIMABAD ROOM NO-2",
+      "baseLocation": "Primary School Ibrahimabad",
+      "room": "-2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school ibrahimabad",
+      "siblingParts": [
+        182,
+        183
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 184,
+      "partName": "Primary School Surajpur Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL SURAJPUR ROOM NO. 1",
+      "baseLocation": "Primary School Surajpur",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school surajpur",
+      "siblingParts": [
+        184,
+        185
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 185,
+      "partName": "Primary School Surajpur Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL SURAJPUR ROOM NO. 2",
+      "baseLocation": "Primary School Surajpur",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school surajpur",
+      "siblingParts": [
+        184,
+        185
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 186,
+      "partName": "Vibhuti Narayan Inter College Surajpur Room No. 1",
+      "rawPartName": "VIBHUTI NARAYAN INTER COLLEGE SURAJPUR ROOM NO. 1",
+      "baseLocation": "Vibhuti Narayan Inter College Surajpur",
+      "room": "1",
+      "facilityType": "College / High School",
+      "locationGroupKey": "vibhuti narayan inter college surajpur",
+      "siblingParts": [
+        186,
+        187
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 187,
+      "partName": "Vibhuti Narayan Inter College Surajpur Room No. 2",
+      "rawPartName": "VIBHUTI NARAYAN INTER COLLEGE SURAJPUR ROOM NO. 2",
+      "baseLocation": "Vibhuti Narayan Inter College Surajpur",
+      "room": "2",
+      "facilityType": "College / High School",
+      "locationGroupKey": "vibhuti narayan inter college surajpur",
+      "siblingParts": [
+        186,
+        187
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 188,
+      "partName": "Primary School Sarphora",
+      "rawPartName": "PRIMARY SCHOOL SARPHORA",
+      "baseLocation": "Primary School Sarphora",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school sarphora",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 189,
+      "partName": "Primary School Roshanpur",
+      "rawPartName": "PRIMARY SCHOOL ROSHANPUR",
+      "baseLocation": "Primary School Roshanpur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school roshanpur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 190,
+      "partName": "Composite School Khajuha Room No-1",
+      "rawPartName": "COMPOSITE SCHOOL KHAJUHA ROOM NO-1",
+      "baseLocation": "Composite School Khajuha",
+      "room": "-1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school khajuha",
+      "siblingParts": [
+        190,
+        191
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 191,
+      "partName": "Composite School Khajuha Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL KHAJUHA ROOM NO. 2",
+      "baseLocation": "Composite School Khajuha",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school khajuha",
+      "siblingParts": [
+        190,
+        191
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 192,
+      "partName": "Primary School Nurullahpur Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL NURULLAHPUR ROOM NO. 1",
+      "baseLocation": "Primary School Nurullahpur",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school nurullahpur",
+      "siblingParts": [
+        192,
+        193
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 193,
+      "partName": "Primary School Nurullahpur Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL NURULLAHPUR ROOM NO. 2",
+      "baseLocation": "Primary School Nurullahpur",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school nurullahpur",
+      "siblingParts": [
+        192,
+        193
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 194,
+      "partName": "Junior High School Kachila Narayanpur",
+      "rawPartName": "JUNIOR HIGH SCHOOL KACHILA NARAYANPUR",
+      "baseLocation": "Junior High School Kachila Narayanpur",
+      "room": null,
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "junior high school kachila narayanpur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 195,
+      "partName": "Primary School Zameen Sarangpur",
+      "rawPartName": "PRIMARY SCHOOL ZAMEEN SARANGPUR",
+      "baseLocation": "Primary School Zameen Sarangpur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school zameen sarangpur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 196,
+      "partName": "Primary School Sikarikol Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL SIKARIKOL ROOM NO. 1",
+      "baseLocation": "Primary School Sikarikol",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school sikarikol",
+      "siblingParts": [
+        196,
+        197,
+        198
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 197,
+      "partName": "Primary School Sikarikol Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL SIKARIKOL ROOM NO. 2",
+      "baseLocation": "Primary School Sikarikol",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school sikarikol",
+      "siblingParts": [
+        196,
+        197,
+        198
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 198,
+      "partName": "Primary School Sikarikol Room No. 3",
+      "rawPartName": "PRIMARY SCHOOL SIKARIKOL ROOM NO. 3",
+      "baseLocation": "Primary School Sikarikol",
+      "room": "3",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school sikarikol",
+      "siblingParts": [
+        196,
+        197,
+        198
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 199,
+      "partName": "Bapu Smarak Inter College Dargah Room No. 1",
+      "rawPartName": "BAPU SMARAK INTER COLLEGE DARGAH ROOM NO. 1",
+      "baseLocation": "Bapu Smarak Inter College Dargah",
+      "room": "1",
+      "facilityType": "College / High School",
+      "locationGroupKey": "bapu smarak inter college dargah",
+      "siblingParts": [
+        199,
+        200,
+        201
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 200,
+      "partName": "Bapu Smarak Inter College Dargah Room No. 2",
+      "rawPartName": "BAPU SMARAK INTER COLLEGE DARGAH ROOM NO. 2",
+      "baseLocation": "Bapu Smarak Inter College Dargah",
+      "room": "2",
+      "facilityType": "College / High School",
+      "locationGroupKey": "bapu smarak inter college dargah",
+      "siblingParts": [
+        199,
+        200,
+        201
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 201,
+      "partName": "Bapu Smarak Inter College Dargah Room No. 3",
+      "rawPartName": "BAPU SMARAK INTER COLLEGE DARGAH ROOM NO. 3",
+      "baseLocation": "Bapu Smarak Inter College Dargah",
+      "room": "3",
+      "facilityType": "College / High School",
+      "locationGroupKey": "bapu smarak inter college dargah",
+      "siblingParts": [
+        199,
+        200,
+        201
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 202,
+      "partName": "Upper Primary School Bhuwalipur",
+      "rawPartName": "UPPER PRIMARY SCHOOL BHUWALIPUR",
+      "baseLocation": "Upper Primary School Bhuwalipur",
+      "room": null,
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "upper primary school bhuwalipur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 203,
+      "partName": "Primary School Khadicha",
+      "rawPartName": "PRIMARY SCHOOL KHADICHA",
+      "baseLocation": "Primary School Khadicha",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school khadicha",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 204,
+      "partName": "Composite School Chakmano Urf Dargah Room No. 1",
+      "rawPartName": "COMPOSITE SCHOOL CHAKMANO URF DARGAH ROOM NO. 1",
+      "baseLocation": "Composite School Chakmano Urf Dargah",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school chakmano urf dargah",
+      "siblingParts": [
+        204,
+        205
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 205,
+      "partName": "Composite School Chakmano Urf Dargah Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL CHAKMANO URF DARGAH ROOM NO. 2",
+      "baseLocation": "Composite School Chakmano Urf Dargah",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school chakmano urf dargah",
+      "siblingParts": [
+        204,
+        205
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 206,
+      "partName": "Primary School Adampur",
+      "rawPartName": "PRIMARY SCHOOL ADAMPUR",
+      "baseLocation": "Primary School Adampur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school adampur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 207,
+      "partName": "Primary School Kolhua Khas",
+      "rawPartName": "PRIMARY SCHOOL KOLHUA KHAS",
+      "baseLocation": "Primary School Kolhua Khas",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school kolhua khas",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 208,
+      "partName": "Junior High School Katghara Mahalu",
+      "rawPartName": "JUNIOR HIGH SCHOOL KATGHARA MAHALU",
+      "baseLocation": "Junior High School Katghara Mahalu",
+      "room": null,
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "junior high school katghara mahalu",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 209,
+      "partName": "Primary School Paliya Bujurg",
+      "rawPartName": "PRIMARY SCHOOL PALIYA BUJURG",
+      "baseLocation": "Primary School Paliya Bujurg",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school paliya bujurg",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 210,
+      "partName": "Primary School Rampur Mafi",
+      "rawPartName": "PRIMARY SCHOOL RAMPUR MAFI",
+      "baseLocation": "Primary School Rampur Mafi",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school rampur mafi",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 211,
+      "partName": "Primary School Devnathpur",
+      "rawPartName": "PRIMARY SCHOOL DEVNATHPUR",
+      "baseLocation": "Primary School Devnathpur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school devnathpur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 212,
+      "partName": "Primary School Parvezpur",
+      "rawPartName": "PRIMARY SCHOOL PARVEZPUR",
+      "baseLocation": "Primary School Parvezpur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school parvezpur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 213,
+      "partName": "Primary School Belbhadrapur",
+      "rawPartName": "PRIMARY SCHOOL BELBHADRAPUR",
+      "baseLocation": "Primary School Belbhadrapur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school belbhadrapur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 214,
+      "partName": "Primary School Kuchai Room No 1",
+      "rawPartName": "PRIMARY SCHOOL KUCHAI ROOM NO 1",
+      "baseLocation": "Primary School Kuchai",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school kuchai",
+      "siblingParts": [
+        214,
+        215
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 215,
+      "partName": "Primary School Kuchai Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL KUCHAI ROOM NO. 2",
+      "baseLocation": "Primary School Kuchai",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school kuchai",
+      "siblingParts": [
+        214,
+        215
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 216,
+      "partName": "Primary School Dariyabad",
+      "rawPartName": "PRIMARY SCHOOL DARIYABAD",
+      "baseLocation": "Primary School Dariyabad",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school dariyabad",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 217,
+      "partName": "Primary School Poonapar",
+      "rawPartName": "PRIMARY SCHOOL POONAPAR",
+      "baseLocation": "Primary School Poonapar",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school poonapar",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 218,
+      "partName": "Upper Primary School Gulauri Khurd",
+      "rawPartName": "UPPER PRIMARY SCHOOL GULAURI KHURD",
+      "baseLocation": "Upper Primary School Gulauri Khurd",
+      "room": null,
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "upper primary school gulauri khurd",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 219,
+      "partName": "Primary School Itaura Khurd",
+      "rawPartName": "PRIMARY SCHOOL ITAURA KHURD",
+      "baseLocation": "Primary School Itaura Khurd",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school itaura khurd",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 220,
+      "partName": "Composite School Dharampur Kasayar",
+      "rawPartName": "COMPOSITE SCHOOL DHARAMPUR KASAYAR",
+      "baseLocation": "Composite School Dharampur Kasayar",
+      "room": null,
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school dharampur kasayar",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 221,
+      "partName": "Composite School Makhmelpur",
+      "rawPartName": "COMPOSITE SCHOOL MAKHMELPUR",
+      "baseLocation": "Composite School Makhmelpur",
+      "room": null,
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school makhmelpur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 222,
+      "partName": "Composite School Sipah Ibrahimabad Room No. 1",
+      "rawPartName": "COMPOSITE SCHOOL SIPAH IBRAHIMABAD ROOM NO. 1",
+      "baseLocation": "Composite School Sipah Ibrahimabad",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school sipah ibrahimabad",
+      "siblingParts": [
+        222,
+        223,
+        224
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 223,
+      "partName": "Composite School Sipah Ibrahimabad Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL SIPAH IBRAHIMABAD ROOM NO. 2",
+      "baseLocation": "Composite School Sipah Ibrahimabad",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school sipah ibrahimabad",
+      "siblingParts": [
+        222,
+        223,
+        224
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 224,
+      "partName": "Composite School Sipah Ibrahimabad Room No. 3",
+      "rawPartName": "COMPOSITE SCHOOL SIPAH IBRAHIMABAD ROOM NO. 3",
+      "baseLocation": "Composite School Sipah Ibrahimabad",
+      "room": "3",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school sipah ibrahimabad",
+      "siblingParts": [
+        222,
+        223,
+        224
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 225,
+      "partName": "Primary School Sipah Ibrahimabad Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL SIPAH IBRAHIMABAD ROOM NO. 1",
+      "baseLocation": "Primary School Sipah Ibrahimabad",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school sipah ibrahimabad",
+      "siblingParts": [
+        225,
+        226
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 226,
+      "partName": "Primary School Sipah Ibrahimabad Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL SIPAH IBRAHIMABAD ROOM NO. 2",
+      "baseLocation": "Primary School Sipah Ibrahimabad",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school sipah ibrahimabad",
+      "siblingParts": [
+        225,
+        226
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 227,
+      "partName": "Composite School Nathupur Room No 1",
+      "rawPartName": "COMPOSITE SCHOOL NATHUPUR ROOM NO 1",
+      "baseLocation": "Composite School Nathupur",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school nathupur",
+      "siblingParts": [
+        227,
+        228
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 228,
+      "partName": "Composite School Nathupur Room No-2",
+      "rawPartName": "COMPOSITE SCHOOL NATHUPUR ROOM NO-2",
+      "baseLocation": "Composite School Nathupur",
+      "room": "-2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school nathupur",
+      "siblingParts": [
+        227,
+        228
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 229,
+      "partName": "Primary School Baharampur Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL BAHARAMPUR ROOM NO. 1",
+      "baseLocation": "Primary School Baharampur",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school baharampur",
+      "siblingParts": [
+        54,
+        229,
+        230
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 230,
+      "partName": "Primary School Baharampur Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL BAHARAMPUR ROOM NO. 2",
+      "baseLocation": "Primary School Baharampur",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school baharampur",
+      "siblingParts": [
+        54,
+        229,
+        230
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 231,
+      "partName": "Primary School Hasanpur Mu.bahrampur",
+      "rawPartName": "PRIMARY SCHOOL HASANPUR MU.BAHRAMPUR",
+      "baseLocation": "Primary School Hasanpur Mu.bahrampur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school hasanpur mu.bahrampur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 232,
+      "partName": "Composite School Bankata Baharampur",
+      "rawPartName": "COMPOSITE SCHOOL BANKATA BAHARAMPUR",
+      "baseLocation": "Composite School Bankata Baharampur",
+      "room": null,
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school bankata baharampur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 233,
+      "partName": "Primary School Chhapradhusar",
+      "rawPartName": "PRIMARY SCHOOL CHHAPRADHUSAR",
+      "baseLocation": "Primary School Chhapradhusar",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school chhapradhusar",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 234,
+      "partName": "Primary School Karanpur",
+      "rawPartName": "PRIMARY SCHOOL KARANPUR",
+      "baseLocation": "Primary School Karanpur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school karanpur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 235,
+      "partName": "Baba B.mall.v.s.n. Lakura",
+      "rawPartName": "BABA B.MALL.V.S.N. LAKURA",
+      "baseLocation": "Baba B.mall.v.s.n. Lakura",
+      "room": null,
+      "facilityType": "Other Institution",
+      "locationGroupKey": "baba b.mall.v.s.n. lakura",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 236,
+      "partName": "Primary School Parshurampur Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL PARSHURAMPUR ROOM NO. 1",
+      "baseLocation": "Primary School Parshurampur",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school parshurampur",
+      "siblingParts": [
+        236,
+        237
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 237,
+      "partName": "Primary School Parshurampur Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL PARSHURAMPUR ROOM NO. 2",
+      "baseLocation": "Primary School Parshurampur",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school parshurampur",
+      "siblingParts": [
+        236,
+        237
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 238,
+      "partName": "Composite School Jajauli Room No. 1",
+      "rawPartName": "COMPOSITE SCHOOL JAJAULI ROOM NO. 1",
+      "baseLocation": "Composite School Jajauli",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school jajauli",
+      "siblingParts": [
+        238,
+        239
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 239,
+      "partName": "Composite School Jajauli Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL JAJAULI ROOM NO. 2",
+      "baseLocation": "Composite School Jajauli",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school jajauli",
+      "siblingParts": [
+        238,
+        239
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 240,
+      "partName": "Girls Junior High School Lohia Hirajpatti Room No. 1",
+      "rawPartName": "GIRLS JUNIOR HIGH SCHOOL LOHIA HIRAJPATTI ROOM NO. 1",
+      "baseLocation": "Girls Junior High School Lohia Hirajpatti",
+      "room": "1",
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "girls junior high school lohia hirajpatti",
+      "siblingParts": [
+        240,
+        241
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 241,
+      "partName": "Girls Junior High School Lohia Hirajpatti Room No. 2",
+      "rawPartName": "GIRLS JUNIOR HIGH SCHOOL LOHIA HIRAJPATTI ROOM NO. 2",
+      "baseLocation": "Girls Junior High School Lohia Hirajpatti",
+      "room": "2",
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "girls junior high school lohia hirajpatti",
+      "siblingParts": [
+        240,
+        241
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 242,
+      "partName": "Primary School Ufrauli Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL UFRAULI ROOM NO. 1",
+      "baseLocation": "Primary School Ufrauli",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school ufrauli",
+      "siblingParts": [
+        242,
+        243
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 243,
+      "partName": "Primary School Ufrauli Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL UFRAULI ROOM NO. 2",
+      "baseLocation": "Primary School Ufrauli",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school ufrauli",
+      "siblingParts": [
+        242,
+        243
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 244,
+      "partName": "Primary School Chhaprabhangi",
+      "rawPartName": "PRIMARY SCHOOL CHHAPRABHANGI",
+      "baseLocation": "Primary School Chhaprabhangi",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school chhaprabhangi",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 245,
+      "partName": "Primary School Zameen Manauli",
+      "rawPartName": "PRIMARY SCHOOL ZAMEEN MANAULI",
+      "baseLocation": "Primary School Zameen Manauli",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school zameen manauli",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 246,
+      "partName": "Samaj Sevak Inter College Bhairopur Mu. Mittupur Room No. 1",
+      "rawPartName": "SAMAJ SEVAK INTER COLLEGE BHAIROPUR MU. MITTUPUR ROOM NO. 1",
+      "baseLocation": "Samaj Sevak Inter College Bhairopur Mu. Mittupur",
+      "room": "1",
+      "facilityType": "College / High School",
+      "locationGroupKey": "samaj sevak inter college bhairopur mu. mittupur",
+      "siblingParts": [
+        246,
+        247,
+        248
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 247,
+      "partName": "Samaj Sevak Inter College Bhairopur Mu. Mittupur Room No. 2",
+      "rawPartName": "SAMAJ SEVAK INTER COLLEGE BHAIROPUR MU. MITTUPUR ROOM NO. 2",
+      "baseLocation": "Samaj Sevak Inter College Bhairopur Mu. Mittupur",
+      "room": "2",
+      "facilityType": "College / High School",
+      "locationGroupKey": "samaj sevak inter college bhairopur mu. mittupur",
+      "siblingParts": [
+        246,
+        247,
+        248
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 248,
+      "partName": "Samaj Sevak Inter College Bhairopur Mu. Mittupur Room No. 3",
+      "rawPartName": "SAMAJ SEVAK INTER COLLEGE BHAIROPUR MU. MITTUPUR ROOM NO. 3",
+      "baseLocation": "Samaj Sevak Inter College Bhairopur Mu. Mittupur",
+      "room": "3",
+      "facilityType": "College / High School",
+      "locationGroupKey": "samaj sevak inter college bhairopur mu. mittupur",
+      "siblingParts": [
+        246,
+        247,
+        248
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 249,
+      "partName": "Composite School Mehdiyakund",
+      "rawPartName": "COMPOSITE SCHOOL MEHDIYAKUND",
+      "baseLocation": "Composite School Mehdiyakund",
+      "room": null,
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school mehdiyakund",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 250,
+      "partName": "Composite School Haibatpur Room No 1",
+      "rawPartName": "COMPOSITE SCHOOL HAIBATPUR ROOM NO 1",
+      "baseLocation": "Composite School Haibatpur",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school haibatpur",
+      "siblingParts": [
+        250,
+        251
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 251,
+      "partName": "Composite School Haibatpur Room No-2",
+      "rawPartName": "COMPOSITE SCHOOL HAIBATPUR ROOM NO-2",
+      "baseLocation": "Composite School Haibatpur",
+      "room": "-2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school haibatpur",
+      "siblingParts": [
+        250,
+        251
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 252,
+      "partName": "Primary School Bhathiya Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL BHATHIYA ROOM NO. 1",
+      "baseLocation": "Primary School Bhathiya",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school bhathiya",
+      "siblingParts": [
+        252,
+        253
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 253,
+      "partName": "Primary School Bhathiya Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL BHATHIYA ROOM NO. 2",
+      "baseLocation": "Primary School Bhathiya",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school bhathiya",
+      "siblingParts": [
+        252,
+        253
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 254,
+      "partName": "Primary School Suggichauri",
+      "rawPartName": "PRIMARY SCHOOL SUGGICHAURI",
+      "baseLocation": "Primary School Suggichauri",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school suggichauri",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 255,
+      "partName": "Primary School Siswan Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL SISWAN ROOM NO. 1",
+      "baseLocation": "Primary School Siswan",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school siswan",
+      "siblingParts": [
+        255,
+        256,
+        257
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 256,
+      "partName": "Primary School Siswan Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL SISWAN ROOM NO. 2",
+      "baseLocation": "Primary School Siswan",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school siswan",
+      "siblingParts": [
+        255,
+        256,
+        257
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 257,
+      "partName": "Primary School Siswan Room No. 3",
+      "rawPartName": "PRIMARY SCHOOL SISWAN ROOM NO. 3",
+      "baseLocation": "Primary School Siswan",
+      "room": "3",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school siswan",
+      "siblingParts": [
+        255,
+        256,
+        257
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 258,
+      "partName": "Primary School Bakhriya",
+      "rawPartName": "PRIMARY SCHOOL BAKHRIYA",
+      "baseLocation": "Primary School Bakhriya",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school bakhriya",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 259,
+      "partName": "Primary School Dharampur Vishunpur Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL DHARAMPUR VISHUNPUR ROOM NO. 1",
+      "baseLocation": "Primary School Dharampur Vishunpur",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school dharampur vishunpur",
+      "siblingParts": [
+        259,
+        260
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 260,
+      "partName": "Primary School Dharampur Vishunpur Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL DHARAMPUR VISHUNPUR ROOM NO. 2",
+      "baseLocation": "Primary School Dharampur Vishunpur",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school dharampur vishunpur",
+      "siblingParts": [
+        259,
+        260
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 261,
+      "partName": "Composite School Nakihwa Room No. 1",
+      "rawPartName": "COMPOSITE SCHOOL NAKIHWA ROOM NO. 1",
+      "baseLocation": "Composite School Nakihwa",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school nakihwa",
+      "siblingParts": [
+        261,
+        262,
+        263,
+        264
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 262,
+      "partName": "Composite School Nakihwa Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL NAKIHWA ROOM NO. 2",
+      "baseLocation": "Composite School Nakihwa",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school nakihwa",
+      "siblingParts": [
+        261,
+        262,
+        263,
+        264
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 263,
+      "partName": "Composite School Nakihwa Room No. 3",
+      "rawPartName": "COMPOSITE SCHOOL NAKIHWA ROOM NO. 3",
+      "baseLocation": "Composite School Nakihwa",
+      "room": "3",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school nakihwa",
+      "siblingParts": [
+        261,
+        262,
+        263,
+        264
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 264,
+      "partName": "Composite School Nakihwa Room No. 4",
+      "rawPartName": "COMPOSITE SCHOOL NAKIHWA ROOM NO. 4",
+      "baseLocation": "Composite School Nakihwa",
+      "room": "4",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school nakihwa",
+      "siblingParts": [
+        261,
+        262,
+        263,
+        264
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 265,
+      "partName": "Primary School Khairadevara Dubari",
+      "rawPartName": "PRIMARY SCHOOL KHAIRADEVARA DUBARI",
+      "baseLocation": "Primary School Khairadevara Dubari",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school khairadevara dubari",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 266,
+      "partName": "Janata Shiksha Niketan Inter College Dubari Room No.-1",
+      "rawPartName": "JANATA SHIKSHA NIKETAN INTER COLLEGE DUBARI ROOM NO.-1",
+      "baseLocation": "Janata Shiksha Niketan Inter College Dubari",
+      "room": "-1",
+      "facilityType": "College / High School",
+      "locationGroupKey": "janata shiksha niketan inter college dubari",
+      "siblingParts": [
+        266,
+        267,
+        268,
+        269
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 267,
+      "partName": "Janata Shiksha Niketan Inter College Dubari Room No-2",
+      "rawPartName": "JANATA SHIKSHA NIKETAN INTER COLLEGE DUBARI ROOM NO-2",
+      "baseLocation": "Janata Shiksha Niketan Inter College Dubari",
+      "room": "-2",
+      "facilityType": "College / High School",
+      "locationGroupKey": "janata shiksha niketan inter college dubari",
+      "siblingParts": [
+        266,
+        267,
+        268,
+        269
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 268,
+      "partName": "Janata Shiksha Niketan Inter College Dubari Room No.-3",
+      "rawPartName": "JANATA SHIKSHA NIKETAN INTER COLLEGE DUBARI ROOM NO.-3",
+      "baseLocation": "Janata Shiksha Niketan Inter College Dubari",
+      "room": "-3",
+      "facilityType": "College / High School",
+      "locationGroupKey": "janata shiksha niketan inter college dubari",
+      "siblingParts": [
+        266,
+        267,
+        268,
+        269
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 269,
+      "partName": "Janata Shiksha Niketan Inter College Dubari Room No.-4",
+      "rawPartName": "JANATA SHIKSHA NIKETAN INTER COLLEGE DUBARI ROOM NO.-4",
+      "baseLocation": "Janata Shiksha Niketan Inter College Dubari",
+      "room": "-4",
+      "facilityType": "College / High School",
+      "locationGroupKey": "janata shiksha niketan inter college dubari",
+      "siblingParts": [
+        266,
+        267,
+        268,
+        269
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 270,
+      "partName": "Primary School Tamtha Khargipur",
+      "rawPartName": "PRIMARY SCHOOL TAMTHA KHARGIPUR",
+      "baseLocation": "Primary School Tamtha Khargipur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school tamtha khargipur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 271,
+      "partName": "Harijan Primary School Dubari Room No 1",
+      "rawPartName": "HARIJAN PRIMARY SCHOOL DUBARI ROOM NO 1",
+      "baseLocation": "Harijan Primary School Dubari",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "harijan primary school dubari",
+      "siblingParts": [
+        271,
+        272
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 272,
+      "partName": "Harijan Primary School Dubari Room No-2",
+      "rawPartName": "HARIJAN PRIMARY SCHOOL DUBARI ROOM NO-2",
+      "baseLocation": "Harijan Primary School Dubari",
+      "room": "-2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "harijan primary school dubari",
+      "siblingParts": [
+        271,
+        272
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 273,
+      "partName": "Primary School Dubari Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL DUBARI ROOM NO. 1",
+      "baseLocation": "Primary School Dubari",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school dubari",
+      "siblingParts": [
+        273,
+        274
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 274,
+      "partName": "Primary School Dubari Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL DUBARI ROOM NO. 2",
+      "baseLocation": "Primary School Dubari",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school dubari",
+      "siblingParts": [
+        273,
+        274
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 275,
+      "partName": "Girls Junior High School Dubari Room No. 1",
+      "rawPartName": "GIRLS JUNIOR HIGH SCHOOL DUBARI ROOM NO. 1",
+      "baseLocation": "Girls Junior High School Dubari",
+      "room": "1",
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "girls junior high school dubari",
+      "siblingParts": [
+        275,
+        276,
+        277
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 276,
+      "partName": "Girls Junior High School Dubari Room No. 2",
+      "rawPartName": "GIRLS JUNIOR HIGH SCHOOL DUBARI ROOM NO. 2",
+      "baseLocation": "Girls Junior High School Dubari",
+      "room": "2",
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "girls junior high school dubari",
+      "siblingParts": [
+        275,
+        276,
+        277
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 277,
+      "partName": "Girls Junior High School Dubari Room No. 3",
+      "rawPartName": "GIRLS JUNIOR HIGH SCHOOL DUBARI ROOM NO. 3",
+      "baseLocation": "Girls Junior High School Dubari",
+      "room": "3",
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "girls junior high school dubari",
+      "siblingParts": [
+        275,
+        276,
+        277
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 278,
+      "partName": "Composite School Vigrahpur Dubari Room No. 1",
+      "rawPartName": "COMPOSITE SCHOOL VIGRAHPUR DUBARI ROOM NO. 1",
+      "baseLocation": "Composite School Vigrahpur Dubari",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school vigrahpur dubari",
+      "siblingParts": [
+        278,
+        279
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 279,
+      "partName": "Composite School Vigrahpur Dubari Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL VIGRAHPUR DUBARI ROOM NO. 2",
+      "baseLocation": "Composite School Vigrahpur Dubari",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school vigrahpur dubari",
+      "siblingParts": [
+        278,
+        279
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 280,
+      "partName": "Primary School Lakshmipur",
+      "rawPartName": "PRIMARY SCHOOL LAKSHMIPUR",
+      "baseLocation": "Primary School Lakshmipur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school lakshmipur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 281,
+      "partName": "Composite School Mundadad Maniyar",
+      "rawPartName": "COMPOSITE SCHOOL MUNDADAD MANIYAR",
+      "baseLocation": "Composite School Mundadad Maniyar",
+      "room": null,
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school mundadad maniyar",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 282,
+      "partName": "Composite School Bhavarupur Room No-1",
+      "rawPartName": "COMPOSITE SCHOOL BHAVARUPUR ROOM NO-1",
+      "baseLocation": "Composite School Bhavarupur",
+      "room": "-1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school bhavarupur",
+      "siblingParts": [
+        282,
+        283
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 283,
+      "partName": "Composite School Bhavarupur Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL BHAVARUPUR ROOM NO. 2",
+      "baseLocation": "Composite School Bhavarupur",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school bhavarupur",
+      "siblingParts": [
+        282,
+        283
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 284,
+      "partName": "Primary School Amma Bhelur",
+      "rawPartName": "PRIMARY SCHOOL AMMA BHELUR",
+      "baseLocation": "Primary School Amma Bhelur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school amma bhelur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 285,
+      "partName": "Primary School Mittupur",
+      "rawPartName": "PRIMARY SCHOOL MITTUPUR",
+      "baseLocation": "Primary School Mittupur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school mittupur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 286,
+      "partName": "Composite School Molnapur Room No. 1",
+      "rawPartName": "COMPOSITE SCHOOL MOLNAPUR ROOM NO. 1",
+      "baseLocation": "Composite School Molnapur",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school molnapur",
+      "siblingParts": [
+        286,
+        287,
+        288
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 287,
+      "partName": "Composite School Molnapur Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL MOLNAPUR ROOM NO. 2",
+      "baseLocation": "Composite School Molnapur",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school molnapur",
+      "siblingParts": [
+        286,
+        287,
+        288
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 288,
+      "partName": "Composite School Molnapur Room No. 3",
+      "rawPartName": "COMPOSITE SCHOOL MOLNAPUR ROOM NO. 3",
+      "baseLocation": "Composite School Molnapur",
+      "room": "3",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school molnapur",
+      "siblingParts": [
+        286,
+        287,
+        288
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 289,
+      "partName": "Composite School Parasiya Jayaramgiri Room No. 1",
+      "rawPartName": "COMPOSITE SCHOOL PARASIYA JAYARAMGIRI ROOM NO. 1",
+      "baseLocation": "Composite School Parasiya Jayaramgiri",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school parasiya jayaramgiri",
+      "siblingParts": [
+        289,
+        290
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 290,
+      "partName": "Composite School Parasiya Jayaramgiri Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL PARASIYA JAYARAMGIRI ROOM NO. 2",
+      "baseLocation": "Composite School Parasiya Jayaramgiri",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school parasiya jayaramgiri",
+      "siblingParts": [
+        289,
+        290
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 291,
+      "partName": "Composite School Chakki Musadohi Room No 1",
+      "rawPartName": "COMPOSITE SCHOOL CHAKKI MUSADOHI ROOM NO 1",
+      "baseLocation": "Composite School Chakki Musadohi",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school chakki musadohi",
+      "siblingParts": [
+        291,
+        292
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 292,
+      "partName": "Composite School Chakki Musadohi Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL CHAKKI MUSADOHI ROOM NO. 2",
+      "baseLocation": "Composite School Chakki Musadohi",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school chakki musadohi",
+      "siblingParts": [
+        291,
+        292
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 293,
+      "partName": "Primary School Bhedkul Sultanpur Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL BHEDKUL SULTANPUR ROOM NO. 1",
+      "baseLocation": "Primary School Bhedkul Sultanpur",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school bhedkul sultanpur",
+      "siblingParts": [
+        293,
+        294
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 294,
+      "partName": "Primary School Bhedkul Sultanpur Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL BHEDKUL SULTANPUR ROOM NO. 2",
+      "baseLocation": "Primary School Bhedkul Sultanpur",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school bhedkul sultanpur",
+      "siblingParts": [
+        293,
+        294
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 295,
+      "partName": "Composite School Tighra",
+      "rawPartName": "COMPOSITE SCHOOL TIGHRA",
+      "baseLocation": "Composite School Tighra",
+      "room": null,
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school tighra",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 296,
+      "partName": "Primary School Ahirupur",
+      "rawPartName": "PRIMARY SCHOOL AHIRUPUR",
+      "baseLocation": "Primary School Ahirupur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school ahirupur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 297,
+      "partName": "Shri Ram Sundar Pandey Sarvodaya Inter College Gajiyapur Room No. 1",
+      "rawPartName": "SHRI RAM SUNDAR PANDEY SARVODAYA INTER COLLEGE GAJIYAPUR ROOM NO. 1",
+      "baseLocation": "Shri Ram Sundar Pandey Sarvodaya Inter College Gajiyapur",
+      "room": "1",
+      "facilityType": "College / High School",
+      "locationGroupKey": "shri ram sundar pandey sarvodaya inter college gajiyapur",
+      "siblingParts": [
+        297,
+        298
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 298,
+      "partName": "Shri Ram Sundar Pandey Sarvodaya Inter College Gajiyapur Room No. 2",
+      "rawPartName": "SHRI RAM SUNDAR PANDEY SARVODAYA INTER COLLEGE GAJIYAPUR ROOM NO. 2",
+      "baseLocation": "Shri Ram Sundar Pandey Sarvodaya Inter College Gajiyapur",
+      "room": "2",
+      "facilityType": "College / High School",
+      "locationGroupKey": "shri ram sundar pandey sarvodaya inter college gajiyapur",
+      "siblingParts": [
+        297,
+        298
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 299,
+      "partName": "Primary School Kunwarpurwan Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL KUNWARPURWAN ROOM NO. 1",
+      "baseLocation": "Primary School Kunwarpurwan",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school kunwarpurwan",
+      "siblingParts": [
+        299,
+        300
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 300,
+      "partName": "Primary School Kunwarpurwan Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL KUNWARPURWAN ROOM NO. 2",
+      "baseLocation": "Primary School Kunwarpurwan",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school kunwarpurwan",
+      "siblingParts": [
+        299,
+        300
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 301,
+      "partName": "Primary School Nevada Gopalpur No.1 Room No.1",
+      "rawPartName": "PRIMARY SCHOOL NEVADA GOPALPUR NO.1 ROOM NO.1",
+      "baseLocation": "Primary School Nevada Gopalpur No.1",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school nevada gopalpur no.1",
+      "siblingParts": [
+        301,
+        302
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 302,
+      "partName": "Primary School Nevada Gopalpur No.1 Room No.2",
+      "rawPartName": "PRIMARY SCHOOL NEVADA GOPALPUR NO.1 ROOM NO.2",
+      "baseLocation": "Primary School Nevada Gopalpur No.1",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school nevada gopalpur no.1",
+      "siblingParts": [
+        301,
+        302
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 303,
+      "partName": "Primary School Bairiyadih",
+      "rawPartName": "PRIMARY SCHOOL BAIRIYADIH",
+      "baseLocation": "Primary School Bairiyadih",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school bairiyadih",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 304,
+      "partName": "Composite School Lauvasath Room No. 1",
+      "rawPartName": "COMPOSITE SCHOOL LAUVASATH ROOM NO. 1",
+      "baseLocation": "Composite School Lauvasath",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school lauvasath",
+      "siblingParts": [
+        304,
+        305
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 305,
+      "partName": "Composite School Lauvasath Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL LAUVASATH ROOM NO. 2",
+      "baseLocation": "Composite School Lauvasath",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school lauvasath",
+      "siblingParts": [
+        304,
+        305
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 306,
+      "partName": "Composite School Suaah",
+      "rawPartName": "COMPOSITE SCHOOL SUAAH",
+      "baseLocation": "Composite School Suaah",
+      "room": null,
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school suaah",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 307,
+      "partName": "Composite School Gangaupur Room No. 1",
+      "rawPartName": "COMPOSITE SCHOOL GANGAUPUR ROOM NO. 1",
+      "baseLocation": "Composite School Gangaupur",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school gangaupur",
+      "siblingParts": [
+        307,
+        308
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 308,
+      "partName": "Composite School Gangaupur Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL GANGAUPUR ROOM NO. 2",
+      "baseLocation": "Composite School Gangaupur",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school gangaupur",
+      "siblingParts": [
+        307,
+        308
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 309,
+      "partName": "Primary School Talratoy",
+      "rawPartName": "PRIMARY SCHOOL TALRATOY",
+      "baseLocation": "Primary School Talratoy",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school talratoy",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 310,
+      "partName": "Primary School Ramaupur Room No 1",
+      "rawPartName": "PRIMARY SCHOOL RAMAUPUR ROOM NO 1",
+      "baseLocation": "Primary School Ramaupur",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school ramaupur",
+      "siblingParts": [
+        310,
+        311
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 311,
+      "partName": "Primary School Ramaupur Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL RAMAUPUR ROOM NO. 2",
+      "baseLocation": "Primary School Ramaupur",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school ramaupur",
+      "siblingParts": [
+        310,
+        311
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 312,
+      "partName": "Junior High School Sultanpur Barahgawa Room No. 1",
+      "rawPartName": "JUNIOR HIGH SCHOOL SULTANPUR BARAHGAWA ROOM NO. 1",
+      "baseLocation": "Junior High School Sultanpur Barahgawa",
+      "room": "1",
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "junior high school sultanpur barahgawa",
+      "siblingParts": [
+        312,
+        313,
+        314,
+        315,
+        316,
+        317
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 313,
+      "partName": "Junior High School Sultanpur Barahgawa Room No. 2",
+      "rawPartName": "JUNIOR HIGH SCHOOL SULTANPUR BARAHGAWA ROOM NO. 2",
+      "baseLocation": "Junior High School Sultanpur Barahgawa",
+      "room": "2",
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "junior high school sultanpur barahgawa",
+      "siblingParts": [
+        312,
+        313,
+        314,
+        315,
+        316,
+        317
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 314,
+      "partName": "Junior High School Sultanpur Barahgawa Room No. 3",
+      "rawPartName": "JUNIOR HIGH SCHOOL SULTANPUR BARAHGAWA ROOM NO. 3",
+      "baseLocation": "Junior High School Sultanpur Barahgawa",
+      "room": "3",
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "junior high school sultanpur barahgawa",
+      "siblingParts": [
+        312,
+        313,
+        314,
+        315,
+        316,
+        317
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 315,
+      "partName": "Junior High School Sultanpur Barahgawa Room No. 4",
+      "rawPartName": "JUNIOR HIGH SCHOOL SULTANPUR BARAHGAWA ROOM NO. 4",
+      "baseLocation": "Junior High School Sultanpur Barahgawa",
+      "room": "4",
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "junior high school sultanpur barahgawa",
+      "siblingParts": [
+        312,
+        313,
+        314,
+        315,
+        316,
+        317
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 316,
+      "partName": "Junior High School Sultanpur Barahgawa Room No. 5",
+      "rawPartName": "JUNIOR HIGH SCHOOL SULTANPUR BARAHGAWA ROOM NO. 5",
+      "baseLocation": "Junior High School Sultanpur Barahgawa",
+      "room": "5",
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "junior high school sultanpur barahgawa",
+      "siblingParts": [
+        312,
+        313,
+        314,
+        315,
+        316,
+        317
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 317,
+      "partName": "Junior High School Sultanpur Barahgawa Room No. 6",
+      "rawPartName": "JUNIOR HIGH SCHOOL SULTANPUR BARAHGAWA ROOM NO. 6",
+      "baseLocation": "Junior High School Sultanpur Barahgawa",
+      "room": "6",
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "junior high school sultanpur barahgawa",
+      "siblingParts": [
+        312,
+        313,
+        314,
+        315,
+        316,
+        317
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 318,
+      "partName": "Primary School Gangebeer Room No-1",
+      "rawPartName": "PRIMARY SCHOOL GANGEBEER ROOM NO-1",
+      "baseLocation": "Primary School Gangebeer",
+      "room": "-1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school gangebeer",
+      "siblingParts": [
+        318,
+        319,
+        320
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 319,
+      "partName": "Primary School Gangebeer Room No-2",
+      "rawPartName": "PRIMARY SCHOOL GANGEBEER ROOM NO-2",
+      "baseLocation": "Primary School Gangebeer",
+      "room": "-2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school gangebeer",
+      "siblingParts": [
+        318,
+        319,
+        320
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 320,
+      "partName": "Primary School Gangebeer Room No-3",
+      "rawPartName": "PRIMARY SCHOOL GANGEBEER ROOM NO-3",
+      "baseLocation": "Primary School Gangebeer",
+      "room": "-3",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school gangebeer",
+      "siblingParts": [
+        318,
+        319,
+        320
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 321,
+      "partName": "Primary School Khirikotha Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL KHIRIKOTHA ROOM NO. 1",
+      "baseLocation": "Primary School Khirikotha",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school khirikotha",
+      "siblingParts": [
+        321,
+        322
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 322,
+      "partName": "Primary School Khirikotha Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL KHIRIKOTHA ROOM NO. 2",
+      "baseLocation": "Primary School Khirikotha",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school khirikotha",
+      "siblingParts": [
+        321,
+        322
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 323,
+      "partName": "Composite School Pati Room No. 1",
+      "rawPartName": "COMPOSITE SCHOOL PATI ROOM NO. 1",
+      "baseLocation": "Composite School Pati",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school pati",
+      "siblingParts": [
+        323,
+        324
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 324,
+      "partName": "Composite School Pati Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL PATI ROOM NO. 2",
+      "baseLocation": "Composite School Pati",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school pati",
+      "siblingParts": [
+        323,
+        324
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 325,
+      "partName": "Primary School Ahirauli Room No 1",
+      "rawPartName": "PRIMARY SCHOOL AHIRAULI ROOM NO 1",
+      "baseLocation": "Primary School Ahirauli",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school ahirauli",
+      "siblingParts": [
+        325,
+        326
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 326,
+      "partName": "Primary School Ahirauli Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL AHIRAULI ROOM NO. 2",
+      "baseLocation": "Primary School Ahirauli",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school ahirauli",
+      "siblingParts": [
+        325,
+        326
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 327,
+      "partName": "Primary School Katghara Shankar Pratham Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL KATGHARA SHANKAR PRATHAM ROOM NO. 1",
+      "baseLocation": "Primary School Katghara Shankar Pratham",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school katghara shankar pratham",
+      "siblingParts": [
+        327,
+        328,
+        329
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 328,
+      "partName": "Primary School Katghara Shankar Pratham Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL KATGHARA SHANKAR PRATHAM ROOM NO. 2",
+      "baseLocation": "Primary School Katghara Shankar Pratham",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school katghara shankar pratham",
+      "siblingParts": [
+        327,
+        328,
+        329
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 329,
+      "partName": "Primary School Katghara Shankar Pratham Room No. 3",
+      "rawPartName": "PRIMARY SCHOOL KATGHARA SHANKAR PRATHAM ROOM NO. 3",
+      "baseLocation": "Primary School Katghara Shankar Pratham",
+      "room": "3",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school katghara shankar pratham",
+      "siblingParts": [
+        327,
+        328,
+        329
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 330,
+      "partName": "Ambedkar Primary School Katghara Shankar (lathiya)",
+      "rawPartName": "AMBEDKAR PRIMARY SCHOOL KATGHARA SHANKAR (LATHIYA)",
+      "baseLocation": "Ambedkar Primary School Katghara Shankar (lathiya)",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "ambedkar primary school katghara shankar (lathiya)",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 331,
+      "partName": "Primary School Bhelur",
+      "rawPartName": "PRIMARY SCHOOL BHELUR",
+      "baseLocation": "Primary School Bhelur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school bhelur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 332,
+      "partName": "Primary School Kakradih",
+      "rawPartName": "PRIMARY SCHOOL KAKRADIH",
+      "baseLocation": "Primary School Kakradih",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school kakradih",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 333,
+      "partName": "Primary School Katghara Shankar Ii",
+      "rawPartName": "PRIMARY SCHOOL KATGHARA SHANKAR II",
+      "baseLocation": "Primary School Katghara Shankar Ii",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school katghara shankar ii",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 334,
+      "partName": "Composite School Lalanpur Room No. 1",
+      "rawPartName": "COMPOSITE SCHOOL LALANPUR ROOM NO. 1",
+      "baseLocation": "Composite School Lalanpur",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school lalanpur",
+      "siblingParts": [
+        334,
+        335
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 335,
+      "partName": "Composite School Lalanpur Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL LALANPUR ROOM NO. 2",
+      "baseLocation": "Composite School Lalanpur",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school lalanpur",
+      "siblingParts": [
+        334,
+        335
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 336,
+      "partName": "Primary School Jaitpur",
+      "rawPartName": "PRIMARY SCHOOL JAITPUR",
+      "baseLocation": "Primary School Jaitpur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school jaitpur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 337,
+      "partName": "Tarun Inter College Kunda Kuchai Room No. 1",
+      "rawPartName": "TARUN INTER COLLEGE KUNDA KUCHAI ROOM NO. 1",
+      "baseLocation": "Tarun Inter College Kunda Kuchai",
+      "room": "1",
+      "facilityType": "College / High School",
+      "locationGroupKey": "tarun inter college kunda kuchai",
+      "siblingParts": [
+        337,
+        338
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 338,
+      "partName": "Tarun Inter College Kunda Kuchai Room No. 2",
+      "rawPartName": "TARUN INTER COLLEGE KUNDA KUCHAI ROOM NO. 2",
+      "baseLocation": "Tarun Inter College Kunda Kuchai",
+      "room": "2",
+      "facilityType": "College / High School",
+      "locationGroupKey": "tarun inter college kunda kuchai",
+      "siblingParts": [
+        337,
+        338
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 339,
+      "partName": "Primary School Gobaridih Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL GOBARIDIH ROOM NO. 1",
+      "baseLocation": "Primary School Gobaridih",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school gobaridih",
+      "siblingParts": [
+        339,
+        340,
+        341
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 340,
+      "partName": "Primary School Gobaridih Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL GOBARIDIH ROOM NO. 2",
+      "baseLocation": "Primary School Gobaridih",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school gobaridih",
+      "siblingParts": [
+        339,
+        340,
+        341
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 341,
+      "partName": "Primary School Gobaridih Room No. 3",
+      "rawPartName": "PRIMARY SCHOOL GOBARIDIH ROOM NO. 3",
+      "baseLocation": "Primary School Gobaridih",
+      "room": "3",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school gobaridih",
+      "siblingParts": [
+        339,
+        340,
+        341
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 342,
+      "partName": "Composite School Daraudha Madhopur Room No. 1",
+      "rawPartName": "COMPOSITE SCHOOL DARAUDHA MADHOPUR ROOM NO. 1",
+      "baseLocation": "Composite School Daraudha Madhopur",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school daraudha madhopur",
+      "siblingParts": [
+        342,
+        343
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 343,
+      "partName": "Composite School Daraudha Madhopur Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL DARAUDHA MADHOPUR ROOM NO. 2",
+      "baseLocation": "Composite School Daraudha Madhopur",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school daraudha madhopur",
+      "siblingParts": [
+        342,
+        343
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 344,
+      "partName": "Primary School Alapur",
+      "rawPartName": "PRIMARY SCHOOL ALAPUR",
+      "baseLocation": "Primary School Alapur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school alapur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 345,
+      "partName": "Composite School Banpokhara Room No. 1",
+      "rawPartName": "COMPOSITE SCHOOL BANPOKHARA ROOM NO. 1",
+      "baseLocation": "Composite School Banpokhara",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school banpokhara",
+      "siblingParts": [
+        345,
+        346
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 346,
+      "partName": "Composite School Banpokhara Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL BANPOKHARA ROOM NO. 2",
+      "baseLocation": "Composite School Banpokhara",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school banpokhara",
+      "siblingParts": [
+        345,
+        346
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 347,
+      "partName": "Primary School Kushaha",
+      "rawPartName": "PRIMARY SCHOOL KUSHAHA",
+      "baseLocation": "Primary School Kushaha",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school kushaha",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 348,
+      "partName": "Primary School Belagadayan Patti Room No 1",
+      "rawPartName": "PRIMARY SCHOOL BELAGADAYAN PATTI ROOM NO 1",
+      "baseLocation": "Primary School Belagadayan Patti",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school belagadayan patti",
+      "siblingParts": [
+        348,
+        349
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 349,
+      "partName": "Primary School Belagadayan Patti Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL BELAGADAYAN PATTI ROOM NO. 2",
+      "baseLocation": "Primary School Belagadayan Patti",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school belagadayan patti",
+      "siblingParts": [
+        348,
+        349
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 350,
+      "partName": "Primary School Murarpur",
+      "rawPartName": "PRIMARY SCHOOL MURARPUR",
+      "baseLocation": "Primary School Murarpur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school murarpur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 351,
+      "partName": "Composite School Hridaya Patti",
+      "rawPartName": "COMPOSITE SCHOOL HRIDAYA PATTI",
+      "baseLocation": "Composite School Hridaya Patti",
+      "room": null,
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school hridaya patti",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 352,
+      "partName": "Primary School Nandaur",
+      "rawPartName": "PRIMARY SCHOOL NANDAUR",
+      "baseLocation": "Primary School Nandaur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school nandaur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 353,
+      "partName": "Primary School Bhitiya Mafi",
+      "rawPartName": "PRIMARY SCHOOL BHITIYA MAFI",
+      "baseLocation": "Primary School Bhitiya Mafi",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school bhitiya mafi",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 354,
+      "partName": "Primary School Chakkabojh",
+      "rawPartName": "PRIMARY SCHOOL CHAKKABOJH",
+      "baseLocation": "Primary School Chakkabojh",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school chakkabojh",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 355,
+      "partName": "Composite School Siddha Ahilaspur Room No. 1",
+      "rawPartName": "COMPOSITE SCHOOL SIDDHA AHILASPUR ROOM NO. 1",
+      "baseLocation": "Composite School Siddha Ahilaspur",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school siddha ahilaspur",
+      "siblingParts": [
+        355,
+        356,
+        357,
+        358
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 356,
+      "partName": "Composite School Siddha Ahilaspur Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL SIDDHA AHILASPUR ROOM NO. 2",
+      "baseLocation": "Composite School Siddha Ahilaspur",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school siddha ahilaspur",
+      "siblingParts": [
+        355,
+        356,
+        357,
+        358
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 357,
+      "partName": "Composite School Siddha Ahilaspur Room No-3",
+      "rawPartName": "COMPOSITE SCHOOL SIDDHA AHILASPUR ROOM NO-3",
+      "baseLocation": "Composite School Siddha Ahilaspur",
+      "room": "-3",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school siddha ahilaspur",
+      "siblingParts": [
+        355,
+        356,
+        357,
+        358
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 358,
+      "partName": "Composite School Siddha Ahilaspur Room No. 4",
+      "rawPartName": "COMPOSITE SCHOOL SIDDHA AHILASPUR ROOM NO. 4",
+      "baseLocation": "Composite School Siddha Ahilaspur",
+      "room": "4",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school siddha ahilaspur",
+      "siblingParts": [
+        355,
+        356,
+        357,
+        358
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 359,
+      "partName": "Primary School Sarai Mevagiri",
+      "rawPartName": "PRIMARY SCHOOL SARAI MEVAGIRI",
+      "baseLocation": "Primary School Sarai Mevagiri",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school sarai mevagiri",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 360,
+      "partName": "Primary School Surajpura",
+      "rawPartName": "PRIMARY SCHOOL SURAJPURA",
+      "baseLocation": "Primary School Surajpura",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school surajpura",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 361,
+      "partName": "Junior High School Fatehpur Mandav Room No. 1",
+      "rawPartName": "JUNIOR HIGH SCHOOL FATEHPUR MANDAV ROOM NO. 1",
+      "baseLocation": "Junior High School Fatehpur Mandav",
+      "room": "1",
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "junior high school fatehpur mandav",
+      "siblingParts": [
+        361,
+        362,
+        363
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 362,
+      "partName": "Junior High School Fatehpur Mandav Room No. 2",
+      "rawPartName": "JUNIOR HIGH SCHOOL FATEHPUR MANDAV ROOM NO. 2",
+      "baseLocation": "Junior High School Fatehpur Mandav",
+      "room": "2",
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "junior high school fatehpur mandav",
+      "siblingParts": [
+        361,
+        362,
+        363
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 363,
+      "partName": "Junior High School Fatehpur Mandav Room No. 3",
+      "rawPartName": "JUNIOR HIGH SCHOOL FATEHPUR MANDAV ROOM NO. 3",
+      "baseLocation": "Junior High School Fatehpur Mandav",
+      "room": "3",
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "junior high school fatehpur mandav",
+      "siblingParts": [
+        361,
+        362,
+        363
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 364,
+      "partName": "Composite School Dhadhawal Patraon Room No. 1",
+      "rawPartName": "COMPOSITE SCHOOL DHADHAWAL PATRAON ROOM NO. 1",
+      "baseLocation": "Composite School Dhadhawal Patraon",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school dhadhawal patraon",
+      "siblingParts": [
+        364,
+        365
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 365,
+      "partName": "Composite School Dhadhawal Patraon Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL DHADHAWAL PATRAON ROOM NO. 2",
+      "baseLocation": "Composite School Dhadhawal Patraon",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school dhadhawal patraon",
+      "siblingParts": [
+        364,
+        365
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 366,
+      "partName": "Primary School Mahui Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL MAHUI ROOM NO. 1",
+      "baseLocation": "Primary School Mahui",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school mahui",
+      "siblingParts": [
+        366,
+        367
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 367,
+      "partName": "Primary School Mahui Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL MAHUI ROOM NO. 2",
+      "baseLocation": "Primary School Mahui",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school mahui",
+      "siblingParts": [
+        366,
+        367
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 368,
+      "partName": "Primary School Dhilai Firozpur Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL DHILAI FIROZPUR ROOM NO. 1",
+      "baseLocation": "Primary School Dhilai Firozpur",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school dhilai firozpur",
+      "siblingParts": [
+        368,
+        369
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 369,
+      "partName": "Primary School Dhilai Firozpur Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL DHILAI FIROZPUR ROOM NO. 2",
+      "baseLocation": "Primary School Dhilai Firozpur",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school dhilai firozpur",
+      "siblingParts": [
+        368,
+        369
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 370,
+      "partName": "Primary School Gurumha Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL GURUMHA ROOM NO. 1",
+      "baseLocation": "Primary School Gurumha",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school gurumha",
+      "siblingParts": [
+        370,
+        371
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 371,
+      "partName": "Primary School Gurumha Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL GURUMHA ROOM NO. 2",
+      "baseLocation": "Primary School Gurumha",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school gurumha",
+      "siblingParts": [
+        370,
+        371
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 372,
+      "partName": "Primary School Maryadpur Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL MARYADPUR ROOM NO. 1",
+      "baseLocation": "Primary School Maryadpur",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school maryadpur",
+      "siblingParts": [
+        372,
+        373,
+        374
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 373,
+      "partName": "Primary School Maryadpur Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL MARYADPUR ROOM NO. 2",
+      "baseLocation": "Primary School Maryadpur",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school maryadpur",
+      "siblingParts": [
+        372,
+        373,
+        374
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 374,
+      "partName": "Primary School Maryadpur Room No. 3",
+      "rawPartName": "PRIMARY SCHOOL MARYADPUR ROOM NO. 3",
+      "baseLocation": "Primary School Maryadpur",
+      "room": "3",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school maryadpur",
+      "siblingParts": [
+        372,
+        373,
+        374
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 375,
+      "partName": "Junior High School Maryadpur Room No. 1",
+      "rawPartName": "JUNIOR HIGH SCHOOL MARYADPUR ROOM NO. 1",
+      "baseLocation": "Junior High School Maryadpur",
+      "room": "1",
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "junior high school maryadpur",
+      "siblingParts": [
+        375,
+        376,
+        377
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 376,
+      "partName": "Junior High School Maryadpur Room No. 2",
+      "rawPartName": "JUNIOR HIGH SCHOOL MARYADPUR ROOM NO. 2",
+      "baseLocation": "Junior High School Maryadpur",
+      "room": "2",
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "junior high school maryadpur",
+      "siblingParts": [
+        375,
+        376,
+        377
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 377,
+      "partName": "Junior High School Maryadpur Room No. 3",
+      "rawPartName": "JUNIOR HIGH SCHOOL MARYADPUR ROOM NO. 3",
+      "baseLocation": "Junior High School Maryadpur",
+      "room": "3",
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "junior high school maryadpur",
+      "siblingParts": [
+        375,
+        376,
+        377
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 378,
+      "partName": "Primary School Marufpur Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL MARUFPUR ROOM NO. 1",
+      "baseLocation": "Primary School Marufpur",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school marufpur",
+      "siblingParts": [
+        378,
+        379
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 379,
+      "partName": "Primary School Marufpur Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL MARUFPUR ROOM NO. 2",
+      "baseLocation": "Primary School Marufpur",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school marufpur",
+      "siblingParts": [
+        378,
+        379
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 380,
+      "partName": "Gandhi Vidyalaya Inter College Maroofpur Maryadpur",
+      "rawPartName": "GANDHI VIDYALAYA INTER COLLEGE MAROOFPUR MARYADPUR",
+      "baseLocation": "Gandhi Vidyalaya Inter College Maroofpur Maryadpur",
+      "room": null,
+      "facilityType": "College / High School",
+      "locationGroupKey": "gandhi vidyalaya inter college maroofpur maryadpur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 381,
+      "partName": "Primary School Paharipur Khiriya",
+      "rawPartName": "PRIMARY SCHOOL PAHARIPUR KHIRIYA",
+      "baseLocation": "Primary School Paharipur Khiriya",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school paharipur khiriya",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 382,
+      "partName": "Primary School Bhedwara Mall",
+      "rawPartName": "PRIMARY SCHOOL BHEDWARA MALL",
+      "baseLocation": "Primary School Bhedwara Mall",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school bhedwara mall",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 383,
+      "partName": "Composite School Lakhanaur Room No. 1",
+      "rawPartName": "COMPOSITE SCHOOL LAKHANAUR ROOM NO. 1",
+      "baseLocation": "Composite School Lakhanaur",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school lakhanaur",
+      "siblingParts": [
+        383,
+        384,
+        385
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 384,
+      "partName": "Composite School Lakhanaur Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL LAKHANAUR ROOM NO. 2",
+      "baseLocation": "Composite School Lakhanaur",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school lakhanaur",
+      "siblingParts": [
+        383,
+        384,
+        385
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 385,
+      "partName": "Composite School Lakhanaur Room No. 3",
+      "rawPartName": "COMPOSITE SCHOOL LAKHANAUR ROOM NO. 3",
+      "baseLocation": "Composite School Lakhanaur",
+      "room": "3",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school lakhanaur",
+      "siblingParts": [
+        383,
+        384,
+        385
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 386,
+      "partName": "Primary School Chandpur Rampur Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL CHANDPUR RAMPUR ROOM NO. 1",
+      "baseLocation": "Primary School Chandpur Rampur",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school chandpur rampur",
+      "siblingParts": [
+        386,
+        387,
+        388
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 387,
+      "partName": "Primary School Chandpur Rampur Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL CHANDPUR RAMPUR ROOM NO. 2",
+      "baseLocation": "Primary School Chandpur Rampur",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school chandpur rampur",
+      "siblingParts": [
+        386,
+        387,
+        388
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 388,
+      "partName": "Primary School Chandpur Rampur Room No. 3",
+      "rawPartName": "PRIMARY SCHOOL CHANDPUR RAMPUR ROOM NO. 3",
+      "baseLocation": "Primary School Chandpur Rampur",
+      "room": "3",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school chandpur rampur",
+      "siblingParts": [
+        386,
+        387,
+        388
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 389,
+      "partName": "Madrasa Nasrul Uloom Rampur Salempur (rasulpur Adampur Urf Rampur) Room No. 1",
+      "rawPartName": "MADRASA NASRUL ULOOM RAMPUR SALEMPUR (RASULPUR ADAMPUR URF RAMPUR) ROOM NO. 1",
+      "baseLocation": "Madrasa Nasrul Uloom Rampur Salempur (rasulpur Adampur Urf Rampur)",
+      "room": "1",
+      "facilityType": "Madrasa",
+      "locationGroupKey": "madrasa nasrul uloom rampur salempur (rasulpur adampur urf rampur)",
+      "siblingParts": [
+        389,
+        390,
+        391,
+        392
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 390,
+      "partName": "Madrasa Nasrul Uloom Rampur Salempur (rasulpur Adampur Urf Rampur) Room No. 2",
+      "rawPartName": "MADRASA NASRUL ULOOM RAMPUR SALEMPUR (RASULPUR ADAMPUR URF RAMPUR) ROOM NO. 2",
+      "baseLocation": "Madrasa Nasrul Uloom Rampur Salempur (rasulpur Adampur Urf Rampur)",
+      "room": "2",
+      "facilityType": "Madrasa",
+      "locationGroupKey": "madrasa nasrul uloom rampur salempur (rasulpur adampur urf rampur)",
+      "siblingParts": [
+        389,
+        390,
+        391,
+        392
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 391,
+      "partName": "Madrasa Nasrul Uloom Rampur Salempur (rasulpur Adampur Urf Rampur) Room No. 3",
+      "rawPartName": "MADRASA NASRUL ULOOM RAMPUR SALEMPUR (RASULPUR ADAMPUR URF RAMPUR) ROOM NO. 3",
+      "baseLocation": "Madrasa Nasrul Uloom Rampur Salempur (rasulpur Adampur Urf Rampur)",
+      "room": "3",
+      "facilityType": "Madrasa",
+      "locationGroupKey": "madrasa nasrul uloom rampur salempur (rasulpur adampur urf rampur)",
+      "siblingParts": [
+        389,
+        390,
+        391,
+        392
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 392,
+      "partName": "Madrasa Nasrul Uloom Rampur Salempur (rasulpur Adampur Urf Rampur) Room No. 4",
+      "rawPartName": "MADRASA NASRUL ULOOM RAMPUR SALEMPUR (RASULPUR ADAMPUR URF RAMPUR) ROOM NO. 4",
+      "baseLocation": "Madrasa Nasrul Uloom Rampur Salempur (rasulpur Adampur Urf Rampur)",
+      "room": "4",
+      "facilityType": "Madrasa",
+      "locationGroupKey": "madrasa nasrul uloom rampur salempur (rasulpur adampur urf rampur)",
+      "siblingParts": [
+        389,
+        390,
+        391,
+        392
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 393,
+      "partName": "Primary School Kandhrapur",
+      "rawPartName": "PRIMARY SCHOOL KANDHRAPUR",
+      "baseLocation": "Primary School Kandhrapur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school kandhrapur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 394,
+      "partName": "Primary School Gopalpur Nisfi",
+      "rawPartName": "PRIMARY SCHOOL GOPALPUR NISFI",
+      "baseLocation": "Primary School Gopalpur Nisfi",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school gopalpur nisfi",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 395,
+      "partName": "Junior High School Kamal Sagar Room No. 1",
+      "rawPartName": "JUNIOR HIGH SCHOOL KAMAL SAGAR ROOM NO. 1",
+      "baseLocation": "Junior High School Kamal Sagar",
+      "room": "1",
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "junior high school kamal sagar",
+      "siblingParts": [
+        395,
+        396
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 396,
+      "partName": "Junior High School Kamal Sagar Room No. 2",
+      "rawPartName": "JUNIOR HIGH SCHOOL KAMAL SAGAR ROOM NO. 2",
+      "baseLocation": "Junior High School Kamal Sagar",
+      "room": "2",
+      "facilityType": "Junior High / Upper Primary",
+      "locationGroupKey": "junior high school kamal sagar",
+      "siblingParts": [
+        395,
+        396
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 397,
+      "partName": "Primary School Chhathara",
+      "rawPartName": "PRIMARY SCHOOL CHHATHARA",
+      "baseLocation": "Primary School Chhathara",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school chhathara",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 398,
+      "partName": "Primary School Basti Rampur Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL BASTI RAMPUR ROOM NO. 1",
+      "baseLocation": "Primary School Basti Rampur",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school basti rampur",
+      "siblingParts": [
+        398,
+        399
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 399,
+      "partName": "Primary School Basti Rampur Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL BASTI RAMPUR ROOM NO. 2",
+      "baseLocation": "Primary School Basti Rampur",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school basti rampur",
+      "siblingParts": [
+        398,
+        399
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 400,
+      "partName": "Primary School Belauli Bhojipur Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL BELAULI BHOJIPUR ROOM NO. 1",
+      "baseLocation": "Primary School Belauli Bhojipur",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school belauli bhojipur",
+      "siblingParts": [
+        400,
+        401
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 401,
+      "partName": "Primary School Belauli Bhojipur Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL BELAULI BHOJIPUR ROOM NO. 2",
+      "baseLocation": "Primary School Belauli Bhojipur",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school belauli bhojipur",
+      "siblingParts": [
+        400,
+        401
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 402,
+      "partName": "Primary School Gai Gava",
+      "rawPartName": "PRIMARY SCHOOL GAI GAVA",
+      "baseLocation": "Primary School Gai Gava",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school gai gava",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 403,
+      "partName": "Primary School Kathtaraon No-1 Room No-1",
+      "rawPartName": "PRIMARY SCHOOL KATHTARAON NO-1 ROOM NO-1",
+      "baseLocation": "Primary School Kathtaraon No-1",
+      "room": "-1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school kathtaraon no-1",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 404,
+      "partName": "Primary School Kathtaraon No.1 Room No-2",
+      "rawPartName": "PRIMARY SCHOOL KATHTARAON NO.1 ROOM NO-2",
+      "baseLocation": "Primary School Kathtaraon No.1",
+      "room": "-2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school kathtaraon no.1",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 405,
+      "partName": "Primary School Kathtaraon No. 2",
+      "rawPartName": "PRIMARY SCHOOL KATHTARAON NO. 2",
+      "baseLocation": "Primary School Kathtaraon No. 2",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school kathtaraon no. 2",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 406,
+      "partName": "Primary School Fulpur",
+      "rawPartName": "PRIMARY SCHOOL FULPUR",
+      "baseLocation": "Primary School Fulpur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school fulpur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 407,
+      "partName": "Primary School Habibpur Niyamatpur",
+      "rawPartName": "PRIMARY SCHOOL HABIBPUR NIYAMATPUR",
+      "baseLocation": "Primary School Habibpur Niyamatpur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school habibpur niyamatpur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 408,
+      "partName": "Primary School Mahmood Saray Bankari",
+      "rawPartName": "PRIMARY SCHOOL MAHMOOD SARAY BANKARI",
+      "baseLocation": "Primary School Mahmood Saray Bankari",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school mahmood saray bankari",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 409,
+      "partName": "Composite School Padarathpur Room No 1",
+      "rawPartName": "COMPOSITE SCHOOL PADARATHPUR ROOM NO 1",
+      "baseLocation": "Composite School Padarathpur",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school padarathpur",
+      "siblingParts": [
+        409,
+        410
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 410,
+      "partName": "Composite School Padarathpur Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL PADARATHPUR ROOM NO. 2",
+      "baseLocation": "Composite School Padarathpur",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school padarathpur",
+      "siblingParts": [
+        409,
+        410
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 411,
+      "partName": "Primary School Allipur",
+      "rawPartName": "PRIMARY SCHOOL ALLIPUR",
+      "baseLocation": "Primary School Allipur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school allipur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 412,
+      "partName": "Primary School Nemdad Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL NEMDAD ROOM NO. 1",
+      "baseLocation": "Primary School Nemdad",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school nemdad",
+      "siblingParts": [
+        412,
+        413,
+        414
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 413,
+      "partName": "Primary School Nemdad Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL NEMDAD ROOM NO. 2",
+      "baseLocation": "Primary School Nemdad",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school nemdad",
+      "siblingParts": [
+        412,
+        413,
+        414
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 414,
+      "partName": "Primary School Nemdad Room No. 3",
+      "rawPartName": "PRIMARY SCHOOL NEMDAD ROOM NO. 3",
+      "baseLocation": "Primary School Nemdad",
+      "room": "3",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school nemdad",
+      "siblingParts": [
+        412,
+        413,
+        414
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 415,
+      "partName": "Primary School Tajpur",
+      "rawPartName": "PRIMARY SCHOOL TAJPUR",
+      "baseLocation": "Primary School Tajpur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school tajpur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 416,
+      "partName": "Primary School Ladhuwai Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL LADHUWAI ROOM NO. 1",
+      "baseLocation": "Primary School Ladhuwai",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school ladhuwai",
+      "siblingParts": [
+        416,
+        417
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 417,
+      "partName": "Primary School Ladhuwai Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL LADHUWAI ROOM NO. 2",
+      "baseLocation": "Primary School Ladhuwai",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school ladhuwai",
+      "siblingParts": [
+        416,
+        417
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 418,
+      "partName": "Primary School Mustafabad",
+      "rawPartName": "PRIMARY SCHOOL MUSTAFABAD",
+      "baseLocation": "Primary School Mustafabad",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school mustafabad",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 419,
+      "partName": "Primary School Bahadurpur Room No 1",
+      "rawPartName": "PRIMARY SCHOOL BAHADURPUR ROOM NO 1",
+      "baseLocation": "Primary School Bahadurpur",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school bahadurpur",
+      "siblingParts": [
+        118,
+        119,
+        419,
+        420
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 420,
+      "partName": "Primary School Bahadurpur Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL BAHADURPUR ROOM NO. 2",
+      "baseLocation": "Primary School Bahadurpur",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school bahadurpur",
+      "siblingParts": [
+        118,
+        119,
+        419,
+        420
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 421,
+      "partName": "Primary School Chandpur",
+      "rawPartName": "PRIMARY SCHOOL CHANDPUR",
+      "baseLocation": "Primary School Chandpur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school chandpur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 422,
+      "partName": "Composite School Gothabari",
+      "rawPartName": "COMPOSITE SCHOOL GOTHABARI",
+      "baseLocation": "Composite School Gothabari",
+      "room": null,
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school gothabari",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 423,
+      "partName": "Primary School Hasanpur Mu. Nemdar",
+      "rawPartName": "PRIMARY SCHOOL HASANPUR MU. NEMDAR",
+      "baseLocation": "Primary School Hasanpur Mu. Nemdar",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school hasanpur mu. nemdar",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 424,
+      "partName": "Primary School Jawahirpur",
+      "rawPartName": "PRIMARY SCHOOL JAWAHIRPUR",
+      "baseLocation": "Primary School Jawahirpur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school jawahirpur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 425,
+      "partName": "Composite School Muhammadpur Chandapar",
+      "rawPartName": "COMPOSITE SCHOOL MUHAMMADPUR CHANDAPAR",
+      "baseLocation": "Composite School Muhammadpur Chandapar",
+      "room": null,
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school muhammadpur chandapar",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 426,
+      "partName": "Primary School Pyarepur Mishra Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL PYAREPUR MISHRA ROOM NO. 1",
+      "baseLocation": "Primary School Pyarepur Mishra",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school pyarepur mishra",
+      "siblingParts": [
+        426,
+        427
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 427,
+      "partName": "Primary School Pyarepur Mishra Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL PYAREPUR MISHRA ROOM NO. 2",
+      "baseLocation": "Primary School Pyarepur Mishra",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school pyarepur mishra",
+      "siblingParts": [
+        426,
+        427
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 428,
+      "partName": "Primary School Mohiuddinpur",
+      "rawPartName": "PRIMARY SCHOOL MOHIUDDINPUR",
+      "baseLocation": "Primary School Mohiuddinpur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school mohiuddinpur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 429,
+      "partName": "Primary School Kutubpur",
+      "rawPartName": "PRIMARY SCHOOL KUTUBPUR",
+      "baseLocation": "Primary School Kutubpur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school kutubpur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 430,
+      "partName": "Primary School Baudih Room No. 1",
+      "rawPartName": "PRIMARY SCHOOL BAUDIH ROOM NO. 1",
+      "baseLocation": "Primary School Baudih",
+      "room": "1",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school baudih",
+      "siblingParts": [
+        430,
+        431
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 431,
+      "partName": "Primary School Baudih Room No. 2",
+      "rawPartName": "PRIMARY SCHOOL BAUDIH ROOM NO. 2",
+      "baseLocation": "Primary School Baudih",
+      "room": "2",
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school baudih",
+      "siblingParts": [
+        430,
+        431
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 432,
+      "partName": "Composite School Rukunpura",
+      "rawPartName": "COMPOSITE SCHOOL RUKUNPURA",
+      "baseLocation": "Composite School Rukunpura",
+      "room": null,
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school rukunpura",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 433,
+      "partName": "Primary School Hariyaon",
+      "rawPartName": "PRIMARY SCHOOL HARIYAON",
+      "baseLocation": "Primary School Hariyaon",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school hariyaon",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 434,
+      "partName": "Primary School Maturi Mariyam",
+      "rawPartName": "PRIMARY SCHOOL MATURI MARIYAM",
+      "baseLocation": "Primary School Maturi Mariyam",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school maturi mariyam",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 435,
+      "partName": "Composite School Parsupur Mubarakpur",
+      "rawPartName": "COMPOSITE SCHOOL PARSUPUR MUBARAKPUR",
+      "baseLocation": "Composite School Parsupur Mubarakpur",
+      "room": null,
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school parsupur mubarakpur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 436,
+      "partName": "Composite School Tinhari Room No 1",
+      "rawPartName": "COMPOSITE SCHOOL TINHARI ROOM NO 1",
+      "baseLocation": "Composite School Tinhari",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school tinhari",
+      "siblingParts": [
+        436,
+        437
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 437,
+      "partName": "Composite School Tinhari Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL TINHARI ROOM NO. 2",
+      "baseLocation": "Composite School Tinhari",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school tinhari",
+      "siblingParts": [
+        436,
+        437
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 438,
+      "partName": "Primary School Singhasan",
+      "rawPartName": "PRIMARY SCHOOL SINGHASAN",
+      "baseLocation": "Primary School Singhasan",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school singhasan",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 439,
+      "partName": "Primary School Digheda",
+      "rawPartName": "PRIMARY SCHOOL DIGHEDA",
+      "baseLocation": "Primary School Digheda",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school digheda",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 440,
+      "partName": "Primary School Parasi Narharpur",
+      "rawPartName": "PRIMARY SCHOOL PARASI NARHARPUR",
+      "baseLocation": "Primary School Parasi Narharpur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school parasi narharpur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 441,
+      "partName": "Primary School Badanpur",
+      "rawPartName": "PRIMARY SCHOOL BADANPUR",
+      "baseLocation": "Primary School Badanpur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school badanpur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 442,
+      "partName": "Primary School Keshavpur Sultanipur No.1",
+      "rawPartName": "PRIMARY SCHOOL KESHAVPUR SULTANIPUR NO.1",
+      "baseLocation": "Primary School Keshavpur Sultanipur No.1",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school keshavpur sultanipur no.1",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 443,
+      "partName": "Primary School Usuri Sardha",
+      "rawPartName": "PRIMARY SCHOOL USURI SARDHA",
+      "baseLocation": "Primary School Usuri Sardha",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school usuri sardha",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 444,
+      "partName": "Composite School Keshavpur Sultanipur",
+      "rawPartName": "COMPOSITE SCHOOL KESHAVPUR SULTANIPUR",
+      "baseLocation": "Composite School Keshavpur Sultanipur",
+      "room": null,
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school keshavpur sultanipur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 445,
+      "partName": "Composite School Malkauli Room No. 1",
+      "rawPartName": "COMPOSITE SCHOOL MALKAULI ROOM NO. 1",
+      "baseLocation": "Composite School Malkauli",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school malkauli",
+      "siblingParts": [
+        445,
+        446
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 446,
+      "partName": "Composite School Malkauli Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL MALKAULI ROOM NO. 2",
+      "baseLocation": "Composite School Malkauli",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school malkauli",
+      "siblingParts": [
+        445,
+        446
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 447,
+      "partName": "Primary School Hakaripur",
+      "rawPartName": "PRIMARY SCHOOL HAKARIPUR",
+      "baseLocation": "Primary School Hakaripur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school hakaripur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 448,
+      "partName": "Tilak Inter College Fatehpur Talchawar Room No. 1",
+      "rawPartName": "TILAK INTER COLLEGE FATEHPUR TALCHAWAR ROOM NO. 1",
+      "baseLocation": "Tilak Inter College Fatehpur Talchawar",
+      "room": "1",
+      "facilityType": "College / High School",
+      "locationGroupKey": "tilak inter college fatehpur talchawar",
+      "siblingParts": [
+        448,
+        449
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 449,
+      "partName": "Tilak Inter College Fatehpur Talchawar Room No. 2",
+      "rawPartName": "TILAK INTER COLLEGE FATEHPUR TALCHAWAR ROOM NO. 2",
+      "baseLocation": "Tilak Inter College Fatehpur Talchawar",
+      "room": "2",
+      "facilityType": "College / High School",
+      "locationGroupKey": "tilak inter college fatehpur talchawar",
+      "siblingParts": [
+        448,
+        449
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 450,
+      "partName": "Composite School Pardaha Jameen Pardaha",
+      "rawPartName": "COMPOSITE SCHOOL PARDAHA JAMEEN PARDAHA",
+      "baseLocation": "Composite School Pardaha Jameen Pardaha",
+      "room": null,
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school pardaha jameen pardaha",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 451,
+      "partName": "Primary School Bhatauli",
+      "rawPartName": "PRIMARY SCHOOL BHATAULI",
+      "baseLocation": "Primary School Bhatauli",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school bhatauli",
+      "siblingParts": [],
+      "isMultiRoom": false
+    },
+    {
+      "partNumber": 452,
+      "partName": "Composite School Saudi Room No. 1",
+      "rawPartName": "COMPOSITE SCHOOL SAUDI ROOM NO. 1",
+      "baseLocation": "Composite School Saudi",
+      "room": "1",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school saudi",
+      "siblingParts": [
+        452,
+        453
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 453,
+      "partName": "Composite School Saudi Room No. 2",
+      "rawPartName": "COMPOSITE SCHOOL SAUDI ROOM NO. 2",
+      "baseLocation": "Composite School Saudi",
+      "room": "2",
+      "facilityType": "Composite School",
+      "locationGroupKey": "composite school saudi",
+      "siblingParts": [
+        452,
+        453
+      ],
+      "isMultiRoom": true
+    },
+    {
+      "partNumber": 454,
+      "partName": "Primary School Nasirapur",
+      "rawPartName": "PRIMARY SCHOOL NASIRAPUR",
+      "baseLocation": "Primary School Nasirapur",
+      "room": null,
+      "facilityType": "Primary School",
+      "locationGroupKey": "primary school nasirapur",
+      "siblingParts": [],
+      "isMultiRoom": false
+    }
+  ]
+}
