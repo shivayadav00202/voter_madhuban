@@ -39,7 +39,7 @@ export function fetchConstituency() {
 }
 
 export function fetchSavedVoters(params = {}, options = {}) {
-  const qs = buildVoterQueryString({ page: 1, limit: 100, ...params });
+  const qs = buildVoterQueryString({ page: 1, limit: 50, ...params });
   return requestJson(`/api/voters?${qs}`, options);
 }
 

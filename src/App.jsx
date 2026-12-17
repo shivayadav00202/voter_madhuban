@@ -42,7 +42,7 @@ export default function App() {
   const [matchingCount, setMatchingCount] = useState(0);
   const [editedCount, setEditedCount] = useState(0);
   const [page, setPage] = useState(1);
-  const [pageSize, setPageSize] = useState(100);
+  const [pageSize, setPageSize] = useState(50);
   const [totalPages, setTotalPages] = useState(1);
   const [anubhagOptions, setAnubhagOptions] = useState([]);
 

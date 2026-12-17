@@ -397,7 +397,7 @@ app.get("/api/voters", ensureDb, async (req, res) => {
 
     const limitParam = req.query.limit;
     const limit =
-      limitParam === "all" ? 2000 : Math.min(Math.max(Number(limitParam) || 100, 1), 2000);
+      limitParam === "all" ? 2000 : Math.min(Math.max(Number(limitParam) || 50, 1), 2000);
     const requestedPage = Math.max(Number(req.query.page) || 1, 1);
 
     const hasNarrowFilter =

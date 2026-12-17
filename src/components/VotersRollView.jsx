@@ -44,7 +44,7 @@ export default function VotersRollView({
   totalCount = 0,
   matchingCount = 0,
   page = 1,
-  pageSize = 100,
+  pageSize = 50,
   totalPages = 1,
   anubhagOptions = [],
   filters,
