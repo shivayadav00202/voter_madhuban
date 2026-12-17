@@ -4,7 +4,6 @@ export default function Header({
   isLoading = false,
   showingCount,
   totalVotersCount,
-  editedCount,
   activeTab,
   onSelectTab,
 }) {
@@ -69,12 +68,6 @@ export default function Header({
               <span>Total</span>
               <strong>{isLoading ? "..." : totalVotersCount.toLocaleString()}</strong>
             </div>
-            {editedCount > 0 && (
-              <div className="stat-chip">
-                <span>Edited</span>
-                <strong>{editedCount.toLocaleString()}</strong>
-              </div>
-            )}
           </div>
         </div>
       </div>

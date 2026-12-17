@@ -40,7 +40,6 @@ export default function App() {
   const [voters, setVoters] = useState([]);
   const [totalDbVoters, setTotalDbVoters] = useState(0);
   const [matchingCount, setMatchingCount] = useState(0);
-  const [editedCount, setEditedCount] = useState(0);
   const [page, setPage] = useState(1);
   const [pageSize, setPageSize] = useState(50);
   const [totalPages, setTotalPages] = useState(1);
@@ -127,7 +126,6 @@ export default function App() {
         error: "",
       });
       lastSyncSigRef.current = `${health.votersCount}:${health.editedCount}:${health.filesCount}`;
-      setEditedCount(health.editedCount || 0);
 
       if (Array.isArray(constRes.parts) && constRes.parts.length > 0) {
         setAllParts(constRes.parts);
@@ -214,7 +212,6 @@ export default function App() {
         const sig = `${health.votersCount}:${health.editedCount}:${health.filesCount}`;
         if (sig !== lastSyncSigRef.current) {
           lastSyncSigRef.current = sig;
-          setEditedCount(health.editedCount || 0);
           const constRes = await fetchConstituency().catch(() => null);
           if (constRes && Array.isArray(constRes.parts) && constRes.parts.length > 0) {
             setAllParts(constRes.parts);
@@ -266,7 +263,6 @@ export default function App() {
       }
       if (health?.ok) {
         lastSyncSigRef.current = `${health.votersCount}:${health.editedCount}:${health.filesCount}`;
-        setEditedCount(health.editedCount || 0);
       }
       await loadCurrentPage(queryParams);
     }
@@ -276,7 +272,6 @@ export default function App() {
     const res = await updateVoterInDb(originalVoter.id, updatedFields);
     const saved = res.voter;
     setVoters((prev) => prev.map((v) => (v.id === originalVoter.id ? saved : v)));
-    setEditedCount((c) => (originalVoter.edited ? c : c + 1));
   };
 
   const exportCsvUrl = useMemo(
@@ -339,7 +334,6 @@ export default function App() {
         isLoading={isInitialLoading}
         showingCount={activeTab === "voters" ? matchingCount : allParts.length}
         totalVotersCount={totalDbVoters}
-        editedCount={editedCount}
         activeTab={activeTab}
         onSelectTab={setActiveTab}
       />

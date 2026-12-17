@@ -862,16 +862,6 @@ select {
   color: var(--text-muted);
 }
 
-.edited-badge {
-  padding: 1px 7px;
-  border-radius: 999px;
-  background: var(--warn-soft);
-  color: var(--warn-text);
-  font-size: 0.68rem;
-  font-weight: 600;
-  line-height: 1.4;
-}
-
 .new-badge {
   padding: 1px 6px;
   border-radius: 999px;
@@ -1001,11 +991,6 @@ select {
   border-radius: 999px;
   font-size: 0.7rem;
   font-weight: 700;
-}
-
-.vmc-tag.edited {
-  background: var(--warn-soft);
-  color: var(--warn-text);
 }
 
 .vmc-tag.new {

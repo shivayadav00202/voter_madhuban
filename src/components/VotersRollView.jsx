@@ -649,7 +649,6 @@ export default function VotersRollView({
                             <div className="voter-name-cell">
                               <span className="voter-name-main">
                                 {v.name || "—"}
-                                {v.edited && <span className="edited-badge">Edited</span>}
                                 {v.isManual && <span className="new-badge">New</span>}
                               </span>
                               <span className="voter-epic-sub">{v.epicNo || "No EPIC ID"}</span>
@@ -738,7 +737,6 @@ export default function VotersRollView({
                             <span className={`gender-badge ${genderClass}`}>
                               {v.age ?? "—"} yrs · {formatGenderLabel(v.gender)}
                             </span>
-                            {v.edited && <span className="vmc-tag edited">Edited</span>}
                             {v.isManual && <span className="vmc-tag new">New</span>}
                           </div>
 
