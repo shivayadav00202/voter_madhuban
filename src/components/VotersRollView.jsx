@@ -524,7 +524,7 @@ export default function VotersRollView({
               <span className="spinner" aria-hidden="true" />
               <div>
                 <h3 className="loader-title">Loading voter records...</h3>
-                <p className="loader-subtitle">Fetching constituency data from MongoDB, please wait.</p>
+                <p className="loader-subtitle">Fetching constituency data from DB, please wait.</p>
               </div>
             </div>
 
