@@ -62,7 +62,7 @@ export default function VotersRollView({
   onEditVoter,
 }) {
   const [showFilters, setShowFilters] = useState(() =>
-    typeof window === "undefined" ? true : window.innerWidth > 960
+    typeof window === "undefined" ? true : window.innerWidth > 1100
   );
   const [showDirectory, setShowDirectory] = useState(false);
 
@@ -359,37 +359,39 @@ export default function VotersRollView({
               </div>
             </div>
 
-            <div className="field">
-              <label className="field-label" htmlFor="flt-house">
-                House No.
-              </label>
-              <input
-                id="flt-house"
-                className="input"
-                type="text"
-                disabled={isLoading}
-                value={filters.houseNo}
-                onChange={(e) => updateFilter({ houseNo: e.target.value })}
-                placeholder="e.g. 228"
-                autoComplete="off"
-              />
-            </div>
+            <div className="field-pair">
+              <div className="field">
+                <label className="field-label" htmlFor="flt-house">
+                  House No.
+                </label>
+                <input
+                  id="flt-house"
+                  className="input"
+                  type="text"
+                  disabled={isLoading}
+                  value={filters.houseNo}
+                  onChange={(e) => updateFilter({ houseNo: e.target.value })}
+                  placeholder="e.g. 228"
+                  autoComplete="off"
+                />
+              </div>
 
-            <div className="field">
-              <label className="field-label" htmlFor="flt-mobile">
-                Mobile No. · मोबाइल
-              </label>
-              <input
-                id="flt-mobile"
-                className="input"
-                type="tel"
-                inputMode="numeric"
-                disabled={isLoading}
-                value={filters.mobileNo}
-                onChange={(e) => updateFilter({ mobileNo: e.target.value })}
-                placeholder="e.g. 9876543210"
-                autoComplete="off"
-              />
+              <div className="field">
+                <label className="field-label" htmlFor="flt-mobile">
+                  Mobile No.
+                </label>
+                <input
+                  id="flt-mobile"
+                  className="input"
+                  type="tel"
+                  inputMode="numeric"
+                  disabled={isLoading}
+                  value={filters.mobileNo}
+                  onChange={(e) => updateFilter({ mobileNo: e.target.value })}
+                  placeholder="98765..."
+                  autoComplete="off"
+                />
+              </div>
             </div>
 
             <div className="field">
@@ -649,13 +651,13 @@ export default function VotersRollView({
               <table className="data-table">
                 <thead>
                   <tr>
-                    <th>Part / Sr. · भाग</th>
-                    <th>Voter · मतदाता</th>
-                    <th>Relative · अभिभावक</th>
+                    <th>Part / Sr.</th>
+                    <th>Voter</th>
+                    <th>Relative</th>
                     <th>Block → Village</th>
                     <th>Section / House</th>
-                    <th>Age &amp; Gender</th>
-                    <th>Mobile · मोबाइल</th>
+                    <th>Age / Gender</th>
+                    <th>Mobile</th>
                     <th>Action</th>
                   </tr>
                 </thead>
