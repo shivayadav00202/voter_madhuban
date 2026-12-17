@@ -841,6 +841,7 @@ select {
   color: var(--text);
   display: inline-flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 6px;
 }
 
@@ -861,12 +862,14 @@ select {
   color: var(--text-muted);
 }
 
-.edited-indicator {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: #d97706;
-  display: inline-block;
+.edited-badge {
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: var(--warn-soft);
+  color: var(--warn-text);
+  font-size: 0.68rem;
+  font-weight: 600;
+  line-height: 1.4;
 }
 
 .new-badge {

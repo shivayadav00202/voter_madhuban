@@ -649,7 +649,7 @@ export default function VotersRollView({
                             <div className="voter-name-cell">
                               <span className="voter-name-main">
                                 {v.name || "—"}
-                                {v.edited && <span className="edited-indicator" title="Edited" />}
+                                {v.edited && <span className="edited-badge">Edited</span>}
                                 {v.isManual && <span className="new-badge">New</span>}
                               </span>
                               <span className="voter-epic-sub">{v.epicNo || "No EPIC ID"}</span>
