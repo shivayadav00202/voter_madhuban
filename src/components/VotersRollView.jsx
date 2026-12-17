@@ -62,7 +62,7 @@ export default function VotersRollView({
   onEditVoter,
 }) {
   const [showFilters, setShowFilters] = useState(() =>
-    typeof window === "undefined" ? true : window.innerWidth > 860
+    typeof window === "undefined" ? true : window.innerWidth > 960
   );
   const [showDirectory, setShowDirectory] = useState(false);
 
@@ -649,13 +649,13 @@ export default function VotersRollView({
               <table className="data-table">
                 <thead>
                   <tr>
-                    <th>Part / Sr.</th>
-                    <th>Voter</th>
-                    <th>Relative</th>
+                    <th>Part / Sr. · भाग</th>
+                    <th>Voter · मतदाता</th>
+                    <th>Relative · अभिभावक</th>
                     <th>Block → Village</th>
                     <th>Section / House</th>
-                    <th>Age & Gender</th>
-                    <th>Mobile</th>
+                    <th>Age &amp; Gender</th>
+                    <th>Mobile · मोबाइल</th>
                     <th>Action</th>
                   </tr>
                 </thead>
@@ -877,6 +877,17 @@ export default function VotersRollView({
 
                 {totalPages > 1 && (
                   <>
+                    {page > 2 && (
+                      <button
+                        type="button"
+                        className="btn btn-secondary btn-sm"
+                        disabled={isFetching}
+                        onClick={() => onPageChange(1)}
+                        title="Back to first page"
+                      >
+                        « First
+                      </button>
+                    )}
                     <button
                       type="button"
                       className="btn btn-secondary btn-sm"
@@ -886,7 +897,7 @@ export default function VotersRollView({
                       Prev
                     </button>
                     <span className="pager-text">
-                      {page.toLocaleString()} / {totalPages.toLocaleString()}
+                      Page {page.toLocaleString()} / {totalPages.toLocaleString()}
                     </span>
                     <button
                       type="button"
