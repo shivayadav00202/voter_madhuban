@@ -25,6 +25,8 @@ const DEFAULT_VOTER_FILTERS = {
   ageMin: "",
   ageMax: "",
   houseNo: "",
+  mobileNo: "",
+  mobileStatus: "ALL",
 };
 
 export default function App() {
@@ -47,6 +49,7 @@ export default function App() {
 
   const [filters, setFilters] = useState(DEFAULT_VOTER_FILTERS);
   const [debouncedSearch, setDebouncedSearch] = useState("");
+  const [debouncedMobileNo, setDebouncedMobileNo] = useState("");
   const [editingVoter, setEditingVoter] = useState(null);
   const [isAddingVoter, setIsAddingVoter] = useState(false);
 
@@ -65,6 +68,17 @@ export default function App() {
     return () => clearTimeout(timer);
   }, [filters.search]);
 
+  useEffect(() => {
+    if (filters.mobileNo === "") {
+      setDebouncedMobileNo("");
+      return undefined;
+    }
+    const timer = setTimeout(() => {
+      setDebouncedMobileNo(filters.mobileNo);
+    }, 250);
+    return () => clearTimeout(timer);
+  }, [filters.mobileNo]);
+
   const queryParams = useMemo(
     () => ({
       page,
@@ -78,11 +92,14 @@ export default function App() {
       ageMin: filters.ageMin,
       ageMax: filters.ageMax,
       houseNo: filters.houseNo,
+      mobileNo: debouncedMobileNo,
+      mobileStatus: filters.mobileStatus,
     }),
     [
       page,
       pageSize,
       debouncedSearch,
+      debouncedMobileNo,
       filters.block,
       filters.village,
       filters.part,
@@ -91,6 +108,7 @@ export default function App() {
       filters.ageMin,
       filters.ageMax,
       filters.houseNo,
+      filters.mobileStatus,
     ]
   );
 
@@ -286,9 +304,12 @@ export default function App() {
         ageMin: filters.ageMin,
         ageMax: filters.ageMax,
         houseNo: filters.houseNo,
+        mobileNo: debouncedMobileNo,
+        mobileStatus: filters.mobileStatus,
       }),
     [
       debouncedSearch,
+      debouncedMobileNo,
       filters.block,
       filters.village,
       filters.part,
@@ -297,6 +318,7 @@ export default function App() {
       filters.ageMin,
       filters.ageMax,
       filters.houseNo,
+      filters.mobileStatus,
     ]
   );
 
@@ -312,9 +334,12 @@ export default function App() {
         ageMin: filters.ageMin,
         ageMax: filters.ageMax,
         houseNo: filters.houseNo,
+        mobileNo: debouncedMobileNo,
+        mobileStatus: filters.mobileStatus,
       }),
     [
       debouncedSearch,
+      debouncedMobileNo,
       filters.block,
       filters.village,
       filters.part,
@@ -323,6 +348,7 @@ export default function App() {
       filters.ageMin,
       filters.ageMax,
       filters.houseNo,
+      filters.mobileStatus,
     ]
   );
 

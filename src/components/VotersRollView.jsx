@@ -92,6 +92,8 @@ export default function VotersRollView({
     if (filters.ageMin !== "") n += 1;
     if (filters.ageMax !== "") n += 1;
     if (filters.houseNo.trim() !== "") n += 1;
+    if (filters.mobileNo.trim() !== "") n += 1;
+    if (filters.mobileStatus !== "ALL") n += 1;
     return n;
   }, [filters]);
 
@@ -148,6 +150,21 @@ export default function VotersRollView({
         key: "house",
         label: `House: ${filters.houseNo}`,
         clear: () => updateFilter({ houseNo: "" }),
+      });
+    }
+    if (filters.mobileNo.trim() !== "") {
+      chips.push({
+        key: "mobileNo",
+        label: `Mobile: ${filters.mobileNo}`,
+        clear: () => updateFilter({ mobileNo: "" }),
+      });
+    }
+    if (filters.mobileStatus !== "ALL") {
+      chips.push({
+        key: "mobileStatus",
+        label:
+          filters.mobileStatus === "HAS" ? "Mobile: Added" : "Mobile: Not added",
+        clear: () => updateFilter({ mobileStatus: "ALL" }),
       });
     }
     return chips;
@@ -356,6 +373,40 @@ export default function VotersRollView({
                 placeholder="e.g. 228"
                 autoComplete="off"
               />
+            </div>
+
+            <div className="field">
+              <label className="field-label" htmlFor="flt-mobile">
+                Mobile No. · मोबाइल
+              </label>
+              <input
+                id="flt-mobile"
+                className="input"
+                type="tel"
+                inputMode="numeric"
+                disabled={isLoading}
+                value={filters.mobileNo}
+                onChange={(e) => updateFilter({ mobileNo: e.target.value })}
+                placeholder="e.g. 9876543210"
+                autoComplete="off"
+              />
+            </div>
+
+            <div className="field">
+              <label className="field-label" htmlFor="flt-mobile-status">
+                Mobile Status
+              </label>
+              <select
+                id="flt-mobile-status"
+                className="select"
+                value={filters.mobileStatus}
+                disabled={isLoading}
+                onChange={(e) => updateFilter({ mobileStatus: e.target.value })}
+              >
+                <option value="ALL">All</option>
+                <option value="HAS">Has mobile number</option>
+                <option value="NONE">No mobile number</option>
+              </select>
             </div>
           </div>
         </aside>

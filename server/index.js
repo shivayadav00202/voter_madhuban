@@ -243,6 +243,20 @@ async function buildVotersQuery(db, params = {}, { includeSearch = true } = {}) 
     andClauses.push({ houseNo: new RegExp(escapeRegex(houseNo), "i") });
   }
 
+  const mobileStatus = String(params.mobileStatus || "").trim().toUpperCase();
+  if (mobileStatus === "HAS") {
+    andClauses.push({ mobileNo: { $exists: true, $nin: ["", null] } });
+  } else if (mobileStatus === "NONE") {
+    andClauses.push({
+      $or: [{ mobileNo: { $exists: false } }, { mobileNo: null }, { mobileNo: "" }],
+    });
+  }
+
+  const mobileNo = String(params.mobileNo || "").trim();
+  if (mobileNo) {
+    andClauses.push({ mobileNo: new RegExp(escapeRegex(mobileNo), "i") });
+  }
+
   if (includeSearch) {
     const search = String(params.search || "").trim();
     if (search) {

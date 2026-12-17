@@ -27,6 +27,10 @@ export function buildVoterQueryString(params = {}) {
   if (params.ageMin !== undefined && params.ageMin !== "") sp.set("ageMin", String(params.ageMin));
   if (params.ageMax !== undefined && params.ageMax !== "") sp.set("ageMax", String(params.ageMax));
   if (params.houseNo && params.houseNo.trim()) sp.set("houseNo", params.houseNo.trim());
+  if (params.mobileNo && params.mobileNo.trim()) sp.set("mobileNo", params.mobileNo.trim());
+  if (params.mobileStatus && params.mobileStatus !== "ALL") {
+    sp.set("mobileStatus", params.mobileStatus);
+  }
   return sp.toString();
 }
 

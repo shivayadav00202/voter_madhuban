@@ -65,6 +65,7 @@ async function ensureIndexes(db) {
     db.collection("voters").createIndex({ assemblyNo: 1, gender: 1, age: 1 }),
     db.collection("voters").createIndex({ assemblyNo: 1, age: 1 }),
     db.collection("voters").createIndex({ assemblyNo: 1, anubhag: 1 }),
+    db.collection("voters").createIndex({ assemblyNo: 1, mobileNo: 1 }),
     db.collection("voters").createIndex({ assemblyNo: 1, edited: 1 }),
     db.collection("voters").createIndex({ epicNo: 1 }),
     db.collection("voters").createIndex({ sourceFile: 1 }),
