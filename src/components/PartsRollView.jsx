@@ -141,9 +141,10 @@ export default function PartsRollView({
                   <button
                     type="button"
                     className={`block-trigger ${blockFilter === b.block ? "active" : ""}`}
-                    onClick={() =>
-                      setBlockFilter((prev) => (prev === b.block ? "ALL" : b.block))
-                    }
+                    onClick={(e) => {
+                      e.currentTarget.blur();
+                      setBlockFilter((prev) => (prev === b.block ? "ALL" : b.block));
+                    }}
                   >
                     <span>ब्लॉक: {b.block}</span>
                     <span className="block-count">

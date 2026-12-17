@@ -629,11 +629,18 @@ select {
   transition: all 0.15s;
 }
 
-.block-trigger:hover,
 .block-trigger.active {
   background: var(--primary);
   border-color: var(--primary);
   color: #ffffff;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .block-trigger:hover:not(.active) {
+    background: var(--primary-soft);
+    border-color: var(--primary);
+    color: var(--primary);
+  }
 }
 
 .block-count {
@@ -666,9 +673,11 @@ select {
   transition: all 0.15s;
 }
 
-.village-chip:hover {
-  border-color: var(--primary);
-  color: var(--primary);
+@media (hover: hover) and (pointer: fine) {
+  .village-chip:hover:not(.active) {
+    border-color: var(--primary);
+    color: var(--primary);
+  }
 }
 
 .village-chip.active {

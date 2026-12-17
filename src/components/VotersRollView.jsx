@@ -539,14 +539,15 @@ export default function VotersRollView({
                         <button
                           type="button"
                           className={`block-trigger ${isBlockActive ? "active" : ""}`}
-                          onClick={() =>
+                          onClick={(e) => {
+                            e.currentTarget.blur();
                             updateFilter({
                               block: isBlockActive ? "ALL" : b.block,
                               village: "ALL",
                               part: "ALL",
                               anubhag: "ALL",
-                            })
-                          }
+                            });
+                          }}
                         >
                           <span>{b.isUnassigned ? b.block : `ब्लॉक: ${b.block}`}</span>
                           <span className="block-count">
@@ -565,7 +566,8 @@ export default function VotersRollView({
                                 type="button"
                                 className={`village-chip ${isVillageActive ? "active" : ""}`}
                                 title={`Parts: ${v.partNumbers.map((n) => `P${n}`).join(", ")}`}
-                                onClick={() =>
+                                onClick={(e) => {
+                                  e.currentTarget.blur();
                                   updateFilter(
                                     isVillageActive
                                       ? {
@@ -580,8 +582,8 @@ export default function VotersRollView({
                                           part: "ALL",
                                           anubhag: "ALL",
                                         }
-                                  )
-                                }
+                                  );
+                                }}
                               >
                                 <span>{v.village}</span>
                                 <span className="village-chip-count">
