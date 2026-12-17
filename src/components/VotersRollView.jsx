@@ -8,6 +8,22 @@ function formatGenderLabel(gender) {
   return gender || "—";
 }
 
+function splitRelation(voter) {
+  if (!voter.relationName && !voter.relationType) {
+    return { label: "Relative · अभिभावक", value: "—" };
+  }
+  const labelMap = {
+    Father: "Father · पिता",
+    Husband: "Husband · पति",
+    Mother: "Mother · माता",
+    Other: "Relative · अन्य",
+  };
+  return {
+    label: labelMap[voter.relationType] || (voter.relationType ? `Relative (${voter.relationType})` : "Relative · अभिभावक"),
+    value: voter.relationName || "—",
+  };
+}
+
 function formatRelation(voter) {
   if (!voter.relationName && !voter.relationType) return "—";
   const prefixMap = {
@@ -45,7 +61,9 @@ export default function VotersRollView({
   onAddVoter,
   onEditVoter,
 }) {
-  const [showFilters, setShowFilters] = useState(true);
+  const [showFilters, setShowFilters] = useState(() =>
+    typeof window === "undefined" ? true : window.innerWidth > 860
+  );
   const [showDirectory, setShowDirectory] = useState(false);
 
   const blockOptions = useMemo(
@@ -695,24 +713,42 @@ export default function VotersRollView({
                   const genderClass =
                     v.gender === "Female" ? "female" : v.gender === "Male" ? "male" : "other";
                   const loc = resolveVoterHierarchy(v, partsByNum);
+                  const rel = splitRelation(v);
                   return (
                     <div
                       className="voter-mobile-card"
                       key={`m-${v.id || `${v.sourceFile}-${v.epicNo}-${v.serialNo}-${idx}`}`}
                     >
                       <div className="vmc-top">
-                        <div>
-                          <div className="voter-name-main">
-                            {v.name || "—"}
-                            {v.edited && <span className="edited-indicator" title="Edited" />}
-                            {v.isManual && <span className="new-badge">New</span>}
+                        <div className="vmc-identity">
+                          <div className="vmc-badges">
+                            <button
+                              type="button"
+                              className="part-pill-btn"
+                              onClick={() =>
+                                updateFilter({
+                                  part: v.partNumber ? String(v.partNumber) : "ALL",
+                                  anubhag: "ALL",
+                                })
+                              }
+                            >
+                              {v.partNumber ? `Part ${v.partNumber}` : "Part —"}
+                              {v.serialNo != null ? ` · #${v.serialNo}` : ""}
+                            </button>
+                            <span className={`gender-badge ${genderClass}`}>
+                              {v.age ?? "—"} yrs · {formatGenderLabel(v.gender)}
+                            </span>
+                            {v.edited && <span className="vmc-tag edited">Edited</span>}
+                            {v.isManual && <span className="vmc-tag new">New</span>}
                           </div>
-                          <div className="voter-epic-sub">
-                            {v.partNumber ? `P${v.partNumber}` : "—"}
-                            {v.serialNo != null ? ` #${v.serialNo}` : ""} ·{" "}
-                            {v.epicNo || "No EPIC ID"}
+
+                          <div className="vmc-name">{v.name || "—"}</div>
+                          <div className="vmc-epic">
+                            <span className="vmc-epic-label">Voter ID:</span>{" "}
+                            <span className="vmc-epic-code">{v.epicNo || "—"}</span>
                           </div>
                         </div>
+
                         <button
                           type="button"
                           className="btn-row-action"
@@ -722,30 +758,46 @@ export default function VotersRollView({
                         </button>
                       </div>
 
-                      <div className="vmc-meta-grid">
-                        <div>
-                          Relative: <strong>{formatRelation(v)}</strong>
+                      <div className="vmc-details-grid">
+                        <div className="vmc-tile span-2">
+                          <span className="vmc-label">{rel.label}</span>
+                          <span className="vmc-value">{rel.value}</span>
                         </div>
-                        <div>
-                          Age / Gender:{" "}
-                          <span className={`gender-badge ${genderClass}`}>
-                            {v.age ?? "—"} · {formatGenderLabel(v.gender)}
+
+                        <div className="vmc-tile">
+                          <span className="vmc-label">Block · ब्लॉक</span>
+                          <span className={`vmc-value ${!loc.block ? "muted" : ""}`}>
+                            {loc.block || "—"}
                           </span>
                         </div>
-                        <div>
-                          Location:{" "}
-                          <strong>
-                            {loc.block ? `${loc.block} → ` : ""}
+
+                        <div className="vmc-tile">
+                          <span className="vmc-label">Village · ग्राम</span>
+                          <span className={`vmc-value ${!(loc.village || v.location) ? "muted" : ""}`}>
                             {loc.village || v.location || "—"}
-                          </strong>
+                          </span>
                         </div>
-                        <div>
-                          House / Mobile:{" "}
-                          <strong>
+
+                        <div className="vmc-tile">
+                          <span className="vmc-label">House No. · मकान</span>
+                          <span className={`vmc-value ${!v.houseNo ? "muted" : ""}`}>
                             {v.houseNo || "—"}
-                            {v.mobileNo ? ` · ${v.mobileNo}` : ""}
-                          </strong>
+                          </span>
                         </div>
+
+                        <div className="vmc-tile">
+                          <span className="vmc-label">Mobile · मोबाइल</span>
+                          <span className={`vmc-value mono ${!v.mobileNo ? "muted" : ""}`}>
+                            {v.mobileNo || "Not added"}
+                          </span>
+                        </div>
+
+                        {v.anubhag && (
+                          <div className="vmc-tile span-2">
+                            <span className="vmc-label">Section · अनुभाग</span>
+                            <span className="vmc-value">{v.anubhag}</span>
+                          </div>
+                        )}
                       </div>
                     </div>
                   );

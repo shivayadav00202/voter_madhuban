@@ -210,7 +210,7 @@ export default function PartsRollView({
           </div>
         </div>
 
-        <div className="table-scroll">
+        <div className="table-scroll desktop-table-wrap">
           <table className="data-table">
             <thead>
               <tr>
@@ -287,6 +287,66 @@ export default function PartsRollView({
               )}
             </tbody>
           </table>
+        </div>
+
+        {/* Mobile Parts Cards */}
+        <div className="mobile-cards-list">
+          {filteredParts.length === 0 ? (
+            <div className="empty-cell">No parts match your search or filter.</div>
+          ) : (
+            filteredParts.map((p) => {
+              const vCount = voterCountsByPart.get(p.partNumber) || 0;
+              return (
+                <div className="voter-mobile-card" key={`mp-${p.partNumber}`}>
+                  <div className="vmc-top">
+                    <div className="vmc-identity">
+                      <div className="vmc-badges">
+                        <button
+                          type="button"
+                          className="part-pill-btn"
+                          onClick={() => onSelectPartVoters(p.partNumber)}
+                        >
+                          Part {p.partNumber}
+                        </button>
+                        <span className="facility-tag">{p.facilityType}</span>
+                      </div>
+                      <div className="vmc-name">{p.partName}</div>
+                    </div>
+
+                    <button
+                      type="button"
+                      className="btn-row-action"
+                      onClick={() => onSelectPartVoters(p.partNumber)}
+                    >
+                      View Voters
+                    </button>
+                  </div>
+
+                  <div className="vmc-details-grid">
+                    <div className="vmc-tile">
+                      <span className="vmc-label">Block · ब्लॉक</span>
+                      <span className={`vmc-value ${!p.block ? "muted" : ""}`}>
+                        {p.block || "—"}
+                      </span>
+                    </div>
+                    <div className="vmc-tile">
+                      <span className="vmc-label">Village · ग्राम</span>
+                      <span className={`vmc-value ${!p.village ? "muted" : ""}`}>
+                        {p.village || "—"}
+                        {p.pinCode ? ` (${p.pinCode})` : ""}
+                      </span>
+                    </div>
+                    <div className="vmc-tile span-2">
+                      <span className="vmc-label">Total Voters · कुल मतदाता</span>
+                      <span className="vmc-value">
+                        {isLoading ? "..." : `${vCount.toLocaleString()} voters`}
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              );
+            })
+          )}
         </div>
       </div>
     </div>
