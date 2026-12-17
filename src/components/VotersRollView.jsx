@@ -72,15 +72,21 @@ export default function VotersRollView({
   );
 
   const partOptions = useMemo(() => {
-    return allParts.map((p) => {
-      const count = Number(p.totalVoters) || 0;
-      const locLabel = p.village || p.partName;
-      return {
-        value: String(p.partNumber),
-        label: `Part ${p.partNumber} · ${locLabel}${count > 0 ? ` (${count.toLocaleString()})` : ""}`,
-      };
-    });
-  }, [allParts]);
+    return allParts
+      .filter((p) => {
+        if (filters.block !== "ALL" && (p.block || "") !== filters.block) return false;
+        if (filters.village !== "ALL" && (p.village || "") !== filters.village) return false;
+        return true;
+      })
+      .map((p) => {
+        const count = Number(p.totalVoters) || 0;
+        const locLabel = p.village || p.partName;
+        return {
+          value: String(p.partNumber),
+          label: `Part ${p.partNumber} · ${locLabel}${count > 0 ? ` (${count.toLocaleString()})` : ""}`,
+        };
+      });
+  }, [allParts, filters.block, filters.village]);
 
   const activeFilterCount = useMemo(() => {
     let n = 0;
@@ -172,14 +178,17 @@ export default function VotersRollView({
 
   const handleBlockFilterChange = (nextBlock) => {
     if (nextBlock === "ALL") {
-      updateFilter({ block: "ALL", village: "ALL", anubhag: "ALL" });
+      updateFilter({ block: "ALL", village: "ALL", part: "ALL", anubhag: "ALL" });
       return;
     }
     const blockEntry = blockVillageTree.find((b) => b.block === nextBlock);
     const hasCurrentVillage = blockEntry?.villages.some((v) => v.village === filters.village);
+    const hasCurrentPart =
+      filters.part !== "ALL" && blockEntry?.partNumbers?.includes(Number(filters.part));
     updateFilter({
       block: nextBlock,
       village: hasCurrentVillage ? filters.village : "ALL",
+      part: hasCurrentPart ? filters.part : "ALL",
       anubhag: "ALL",
     });
   };
@@ -233,7 +242,7 @@ export default function VotersRollView({
                 onChange={(e) => {
                   const chosenVillage = e.target.value;
                   if (chosenVillage === "ALL") {
-                    updateFilter({ village: "ALL", anubhag: "ALL" });
+                    updateFilter({ village: "ALL", part: "ALL", anubhag: "ALL" });
                     return;
                   }
                   const ownerBlock = blockVillageTree.find((b) =>
@@ -245,6 +254,7 @@ export default function VotersRollView({
                       filters.block === "ALL" && ownerBlock && !ownerBlock.isUnassigned
                         ? ownerBlock.block
                         : filters.block,
+                    part: "ALL",
                     anubhag: "ALL",
                   });
                 }}
@@ -277,7 +287,7 @@ export default function VotersRollView({
                 disabled={isLoading}
                 onChange={(e) => updateFilter({ part: e.target.value, anubhag: "ALL" })}
               >
-                <option value="ALL">All parts ({allParts.length})</option>
+                <option value="ALL">All parts ({partOptions.length})</option>
                 {partOptions.map((opt) => (
                   <option key={opt.value} value={opt.value}>
                     {opt.label}
@@ -510,7 +520,9 @@ export default function VotersRollView({
                   <button
                     type="button"
                     className="btn btn-ghost btn-sm"
-                    onClick={() => updateFilter({ block: "ALL", village: "ALL", anubhag: "ALL" })}
+                    onClick={() =>
+                      updateFilter({ block: "ALL", village: "ALL", part: "ALL", anubhag: "ALL" })
+                    }
                   >
                     Show All
                   </button>
@@ -518,61 +530,70 @@ export default function VotersRollView({
               </div>
 
               <div className="directory-grid">
-                {blockVillageTree.map((b) => {
-                  const isBlockActive = filters.block === b.block && filters.village === "ALL";
-                  return (
-                    <div key={b.block} className="block-card">
-                      <button
-                        type="button"
-                        className={`block-trigger ${isBlockActive ? "active" : ""}`}
-                        onClick={() =>
-                          updateFilter({
-                            block: isBlockActive ? "ALL" : b.block,
-                            village: "ALL",
-                            anubhag: "ALL",
-                          })
-                        }
-                      >
-                        <span>{b.isUnassigned ? b.block : `ब्लॉक: ${b.block}`}</span>
-                        <span className="block-count">
-                          {b.villages.length} ग्राम · {b.totalVoters.toLocaleString()}
-                        </span>
-                      </button>
+                {blockVillageTree
+                  .filter((b) => filters.block === "ALL" || b.block === filters.block)
+                  .map((b) => {
+                    const isBlockActive = filters.block === b.block && filters.village === "ALL";
+                    return (
+                      <div key={b.block} className="block-card">
+                        <button
+                          type="button"
+                          className={`block-trigger ${isBlockActive ? "active" : ""}`}
+                          onClick={() =>
+                            updateFilter({
+                              block: isBlockActive ? "ALL" : b.block,
+                              village: "ALL",
+                              part: "ALL",
+                              anubhag: "ALL",
+                            })
+                          }
+                        >
+                          <span>{b.isUnassigned ? b.block : `ब्लॉक: ${b.block}`}</span>
+                          <span className="block-count">
+                            {b.villages.length} ग्राम · {b.totalVoters.toLocaleString()}
+                          </span>
+                        </button>
 
-                      <div className="village-list">
-                        {b.villages.map((v) => {
-                          const isVillageActive =
-                            filters.village === v.village &&
-                            (filters.block === "ALL" || filters.block === b.block);
-                          return (
-                            <button
-                              key={`${b.block}-${v.village}`}
-                              type="button"
-                              className={`village-chip ${isVillageActive ? "active" : ""}`}
-                              title={`Parts: ${v.partNumbers.map((n) => `P${n}`).join(", ")}`}
-                              onClick={() =>
-                                updateFilter(
-                                  isVillageActive
-                                    ? { block: "ALL", village: "ALL", anubhag: "ALL" }
-                                    : {
-                                        block: b.isUnassigned ? "ALL" : b.block,
-                                        village: v.village,
-                                        anubhag: "ALL",
-                                      }
-                                )
-                              }
-                            >
-                              <span>{v.village}</span>
-                              <span className="village-chip-count">
-                                {v.voterCount.toLocaleString()}
-                              </span>
-                            </button>
-                          );
-                        })}
+                        <div className="village-list">
+                          {b.villages.map((v) => {
+                            const isVillageActive =
+                              filters.village === v.village &&
+                              (filters.block === "ALL" || filters.block === b.block);
+                            return (
+                              <button
+                                key={`${b.block}-${v.village}`}
+                                type="button"
+                                className={`village-chip ${isVillageActive ? "active" : ""}`}
+                                title={`Parts: ${v.partNumbers.map((n) => `P${n}`).join(", ")}`}
+                                onClick={() =>
+                                  updateFilter(
+                                    isVillageActive
+                                      ? {
+                                          block: b.isUnassigned ? "ALL" : b.block,
+                                          village: "ALL",
+                                          part: "ALL",
+                                          anubhag: "ALL",
+                                        }
+                                      : {
+                                          block: b.isUnassigned ? "ALL" : b.block,
+                                          village: v.village,
+                                          part: "ALL",
+                                          anubhag: "ALL",
+                                        }
+                                  )
+                                }
+                              >
+                                <span>{v.village}</span>
+                                <span className="village-chip-count">
+                                  {v.voterCount.toLocaleString()}
+                                </span>
+                              </button>
+                            );
+                          })}
+                        </div>
                       </div>
-                    </div>
-                  );
-                })}
+                    );
+                  })}
               </div>
             </div>
           )}

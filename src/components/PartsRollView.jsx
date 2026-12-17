@@ -134,7 +134,9 @@ export default function PartsRollView({
             </div>
 
             <div className="directory-grid">
-              {blockOptions.map((b) => (
+              {blockOptions
+                .filter((b) => blockFilter === "ALL" || b.block === blockFilter)
+                .map((b) => (
                 <div key={b.block} className="block-card">
                   <button
                     type="button"
