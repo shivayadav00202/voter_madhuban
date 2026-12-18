@@ -221,10 +221,11 @@ export default function App() {
     return () => controller.abort();
   }, [filters.block, filters.village, filters.part, dbStatus.connected]);
 
-  // Poll MongoDB health every 6s so newly imported parts or edits auto-refresh
+  // Poll DB health every 15s (when tab visible) so newly imported parts or edits auto-refresh
   useEffect(() => {
     if (!dbStatus.connected) return undefined;
     const timer = setInterval(async () => {
+      if (typeof document !== "undefined" && document.hidden) return;
       try {
         const health = await fetchHealth();
         const sig = `${health.votersCount}:${health.editedCount}:${health.filesCount}`;
@@ -239,7 +240,7 @@ export default function App() {
       } catch {
         // Ignore transient poll error
       }
-    }, 6000);
+    }, 15000);
     return () => clearInterval(timer);
   }, [dbStatus.connected, queryParams, loadCurrentPage]);
 

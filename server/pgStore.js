@@ -4,10 +4,18 @@ const ASSEMBLY_NO = 353;
 
 let cachedParts = null;
 let cachedPartsAt = 0;
+let cachedConstituency = null;
+let cachedConstituencyAt = 0;
+let cachedTotalVoters = null;
+let cachedTotalVotersAt = 0;
 
 function invalidatePartsCache() {
   cachedParts = null;
   cachedPartsAt = 0;
+  cachedConstituency = null;
+  cachedConstituencyAt = 0;
+  cachedTotalVoters = null;
+  cachedTotalVotersAt = 0;
 }
 
 function cleanStr(str) {
@@ -206,7 +214,7 @@ async function buildWhereClause(pool, params = {}, { includeSearch = true } = {}
   if (searchRaw) {
     if (/^[A-Za-z]{2,4}[\/\\]?\d[A-Za-z0-9\/\\-]*$/.test(searchRaw)) {
       const upperEpic = searchRaw.replace(/\\/g, "/").toUpperCase();
-      conditions.push(`epic_no ILIKE ${pushVal(`${escapeLike(upperEpic)}%`)} ESCAPE '\\'`);
+      conditions.push(`epic_no LIKE ${pushVal(`${escapeLike(upperEpic)}%`)} ESCAPE '\\'`);
     } else {
       const patParam = pushVal(`%${escapeLike(searchRaw)}%`);
       const orClauses = [
@@ -291,31 +299,39 @@ export const pgStore = {
 
   async getHealth() {
     const pool = await connectPg();
-    const [dbRes, partsRes, votersRes, filesRes, bookmarksRes] = await Promise.all([
-      pool.query("SELECT current_database() AS db_name"),
-      pool.query("SELECT COUNT(*)::int AS c FROM parts WHERE assembly_no = $1", [ASSEMBLY_NO]),
-      pool.query(
-        "SELECT COUNT(*)::int AS total, COUNT(*) FILTER (WHERE edited)::int AS edited FROM voters WHERE assembly_no = $1",
-        [ASSEMBLY_NO]
-      ),
-      pool.query("SELECT COUNT(*)::int AS c FROM uploaded_files"),
-      pool.query("SELECT COUNT(*)::int AS c FROM bookmarks WHERE assembly_no = $1", [ASSEMBLY_NO]),
-    ]);
+    const res = await pool.query(
+      `SELECT
+         current_database() AS db_name,
+         (SELECT COUNT(*)::int FROM parts WHERE assembly_no = $1) AS parts_count,
+         (SELECT COUNT(*)::int FROM voters WHERE assembly_no = $1) AS voters_count,
+         (SELECT COUNT(*)::int FROM voters WHERE assembly_no = $1 AND edited) AS edited_count,
+         (SELECT COUNT(*)::int FROM uploaded_files) AS files_count,
+         (SELECT COUNT(*)::int FROM bookmarks WHERE assembly_no = $1) AS bookmarks_count`,
+      [ASSEMBLY_NO]
+    );
+    const row = res.rows[0] || {};
+    cachedTotalVoters = row.voters_count ?? cachedTotalVoters;
+    cachedTotalVotersAt = Date.now();
 
     return {
       ok: true,
       connected: true,
       provider: "postgres",
-      dbName: dbRes.rows[0]?.db_name || "neondb",
-      partsCount: partsRes.rows[0]?.c || 0,
-      votersCount: votersRes.rows[0]?.total || 0,
-      editedCount: votersRes.rows[0]?.edited || 0,
-      filesCount: filesRes.rows[0]?.c || 0,
-      bookmarksCount: bookmarksRes.rows[0]?.c || 0,
+      dbName: row.db_name || "neondb",
+      partsCount: row.parts_count || 0,
+      votersCount: row.voters_count || 0,
+      editedCount: row.edited_count || 0,
+      filesCount: row.files_count || 0,
+      bookmarksCount: row.bookmarks_count || 0,
     };
   },
 
   async getConstituency() {
+    const now = Date.now();
+    if (cachedConstituency && now - cachedConstituencyAt < 60000) {
+      return cachedConstituency;
+    }
+
     const pool = await connectPg();
     const fetchAll = async () => {
       const [metaRes, partsRes] = await Promise.all([
@@ -336,6 +352,8 @@ export const pgStore = {
       invalidatePartsCache();
       data = await fetchAll();
     }
+    cachedConstituency = data;
+    cachedConstituencyAt = Date.now();
     return data;
   },
 
@@ -416,35 +434,56 @@ export const pgStore = {
       return { voters: res.rows.map(mapVoterRow) };
     }
 
-    const totalRes = await pool.query(
-      "SELECT COUNT(*)::int AS c FROM voters WHERE assembly_no = $1",
-      [ASSEMBLY_NO]
-    );
-    const totalCount = totalRes.rows[0]?.c || 0;
-
-    let matchingCount = totalCount;
-    if (!isBaseOnly) {
-      const matchRes = await pool.query(`SELECT COUNT(*)::int AS c FROM voters WHERE ${whereSql}`, values);
-      matchingCount = matchRes.rows[0]?.c || 0;
-    }
-
-    const totalPages = Math.max(1, Math.ceil(matchingCount / limit));
-    const page = Math.min(requestedPage, totalPages);
-    const skip = (page - 1) * limit;
-
+    const now = Date.now();
+    const hasCachedTotal = cachedTotalVoters !== null && now - cachedTotalVotersAt < 60000;
+    const reqSkip = (requestedPage - 1) * limit;
     const limitIdx = `$${values.length + 1}`;
     const offsetIdx = `$${values.length + 2}`;
-    const rowsRes = await pool.query(
-      `SELECT ${selectCols}
-       FROM voters
-       WHERE ${whereSql}
-       ORDER BY part_number ASC NULLS LAST, serial_no ASC NULLS LAST, id ASC
-       LIMIT ${limitIdx} OFFSET ${offsetIdx}`,
-      [...values, limit, skip]
-    );
+
+    const [totalRes, matchRes, rowsRes] = await Promise.all([
+      hasCachedTotal
+        ? Promise.resolve(null)
+        : pool.query("SELECT COUNT(*)::int AS c FROM voters WHERE assembly_no = $1", [ASSEMBLY_NO]),
+      isBaseOnly
+        ? Promise.resolve(null)
+        : pool.query(`SELECT COUNT(*)::int AS c FROM voters WHERE ${whereSql}`, values),
+      pool.query(
+        `SELECT ${selectCols}
+         FROM voters
+         WHERE ${whereSql}
+         ORDER BY part_number ASC NULLS LAST, serial_no ASC NULLS LAST, id ASC
+         LIMIT ${limitIdx} OFFSET ${offsetIdx}`,
+        [...values, limit, reqSkip]
+      ),
+    ]);
+
+    const totalCount = hasCachedTotal ? cachedTotalVoters : totalRes.rows[0]?.c || 0;
+    if (!hasCachedTotal) {
+      cachedTotalVoters = totalCount;
+      cachedTotalVotersAt = Date.now();
+    }
+
+    const matchingCount = isBaseOnly ? totalCount : matchRes.rows[0]?.c || 0;
+    const totalPages = Math.max(1, Math.ceil(matchingCount / limit));
+    let page = Math.min(requestedPage, totalPages);
+    let rows = rowsRes.rows;
+
+    if (requestedPage > totalPages && matchingCount > 0) {
+      page = totalPages;
+      const clampedSkip = (page - 1) * limit;
+      const fallbackRes = await pool.query(
+        `SELECT ${selectCols}
+         FROM voters
+         WHERE ${whereSql}
+         ORDER BY part_number ASC NULLS LAST, serial_no ASC NULLS LAST, id ASC
+         LIMIT ${limitIdx} OFFSET ${offsetIdx}`,
+        [...values, limit, clampedSkip]
+      );
+      rows = fallbackRes.rows;
+    }
 
     return {
-      voters: rowsRes.rows.map(mapVoterRow),
+      voters: rows.map(mapVoterRow),
       totalCount,
       matchingCount,
       page,
@@ -725,6 +764,8 @@ export const pgStore = {
         );
       }
       await syncPartCounts(pool, partNumber);
+    } else {
+      invalidatePartsCache();
     }
 
     return mapVoterRow(insertRes.rows[0]);
@@ -795,6 +836,7 @@ export const pgStore = {
     if (res.rows.length === 0) {
       return { notFound: true };
     }
+    invalidatePartsCache();
     return { voter: mapVoterRow(res.rows[0]) };
   },
 
@@ -804,6 +846,7 @@ export const pgStore = {
       pool.query("DELETE FROM voters WHERE assembly_no = $1", [ASSEMBLY_NO]),
       pool.query("DELETE FROM uploaded_files"),
     ]);
+    invalidatePartsCache();
   },
 };
 

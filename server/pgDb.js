@@ -158,6 +158,7 @@ export async function ensurePgIndexes(pool) {
     CREATE INDEX IF NOT EXISTS idx_voters_asm_mobile ON voters (assembly_no, mobile_no);
     CREATE INDEX IF NOT EXISTS idx_voters_asm_edited ON voters (assembly_no, edited);
     CREATE INDEX IF NOT EXISTS idx_voters_epic ON voters (epic_no);
+    CREATE INDEX IF NOT EXISTS idx_voters_epic_pattern ON voters (epic_no text_pattern_ops);
     CREATE INDEX IF NOT EXISTS idx_voters_source_file ON voters (source_file);
   `);
 
@@ -169,6 +170,7 @@ export async function ensurePgIndexes(pool) {
       CREATE INDEX IF NOT EXISTS idx_voters_epic_trgm ON voters USING GIN (epic_no gin_trgm_ops);
       CREATE INDEX IF NOT EXISTS idx_voters_mobile_trgm ON voters USING GIN (mobile_no gin_trgm_ops);
       CREATE INDEX IF NOT EXISTS idx_voters_house_trgm ON voters USING GIN (house_no gin_trgm_ops);
+      CREATE INDEX IF NOT EXISTS idx_voters_anubhag_trgm ON voters USING GIN (anubhag gin_trgm_ops);
       CREATE INDEX IF NOT EXISTS idx_voters_location_trgm ON voters USING GIN (location gin_trgm_ops);
     `);
   } catch (err) {

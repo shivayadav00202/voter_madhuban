@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import zlib from "node:zlib";
 import cors from "cors";
 import dotenv from "dotenv";
 import express from "express";
@@ -22,6 +23,26 @@ const store = usePostgres ? pgStore : mongoStore;
 
 app.use(cors());
 app.use(express.json({ limit: "25mb" }));
+
+// Lightweight gzip compression for JSON/CSV API payloads >= 1 KB
+app.use("/api", (req, res, next) => {
+  const acceptEnc = String(req.headers["accept-encoding"] || "");
+  if (!acceptEnc.includes("gzip")) return next();
+
+  const origJson = res.json.bind(res);
+  res.json = (body) => {
+    const jsonStr = JSON.stringify(body);
+    if (Buffer.byteLength(jsonStr, "utf8") < 1024) {
+      return origJson(body);
+    }
+    const gz = zlib.gzipSync(jsonStr);
+    res.setHeader("Content-Type", "application/json; charset=utf-8");
+    res.setHeader("Content-Encoding", "gzip");
+    res.setHeader("Vary", "Accept-Encoding");
+    return res.send(gz);
+  };
+  next();
+});
 
 async function ensureDb(req, res, next) {
   try {
