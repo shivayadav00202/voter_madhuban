@@ -8,6 +8,7 @@
     "start": "node server/index.js",
     "server": "node server/index.js",
     "seed": "node server/seed.js",
+    "sync-to-pg": "node scripts/sync_mongo_to_postgres.mjs",
     "import-once": "node server/watchImports.js --once",
     "watch-imports": "node server/watchImports.js",
     "build": "vite build",
@@ -19,6 +20,7 @@
     "express": "^4.21.2",
     "mongodb": "^6.13.0",
     "pdfjs-dist": "3.11.174",
+    "pg": "^8.23.1",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
@@ -27,4 +29,3 @@
     "vite": "^6.0.0"
   }
 }
-
