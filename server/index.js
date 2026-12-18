@@ -254,7 +254,7 @@ app.delete("/api/voters", ensureDb, async (req, res) => {
   }
 });
 
-if (fs.existsSync(path.join(DIST_DIR, "index.html"))) {
+if (!process.env.VERCEL && fs.existsSync(path.join(DIST_DIR, "index.html"))) {
   app.use(express.static(DIST_DIR));
   app.get("*", (req, res, next) => {
     if (req.path.startsWith("/api")) return next();
@@ -278,4 +278,8 @@ async function start() {
   }
 }
 
-start();
+if (!process.env.VERCEL) {
+  start();
+}
+
+export default app;

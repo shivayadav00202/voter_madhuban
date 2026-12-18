@@ -54,7 +54,7 @@ async function resolvePoolConfig(rawUrl) {
     user,
     password,
     database,
-    max: 10,
+    max: process.env.VERCEL ? 3 : 10,
     idleTimeoutMillis: 30000,
     connectionTimeoutMillis: 15000,
     ssl: useSsl ? { servername: hostname, rejectUnauthorized: true } : false,
@@ -62,6 +62,13 @@ async function resolvePoolConfig(rawUrl) {
 }
 
 export async function ensurePgSchema(pool, { createSearchIndexes = true } = {}) {
+  const probe = await pool.query(
+    "SELECT to_regclass('public.voters') AS t, to_regclass('public.idx_voters_anubhag_trgm') AS idx"
+  );
+  if (probe.rows[0]?.t && (!createSearchIndexes || probe.rows[0]?.idx)) {
+    return;
+  }
+
   await pool.query(`
     CREATE TABLE IF NOT EXISTS constituencies (
       assembly_no INTEGER PRIMARY KEY,
@@ -189,7 +196,6 @@ export async function connectPg({ skipIndexes = false } = {}) {
 
   const config = await resolvePoolConfig(getPostgresUrl());
   const pool = new Pool(config);
-  await pool.query("SELECT 1");
   await ensurePgSchema(pool, { createSearchIndexes: !skipIndexes });
   poolInstance = pool;
   schemaReady = true;
